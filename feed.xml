@@ -5528,7 +5528,7 @@ ID 154&#13;
         <area_living>43</area_living>
         <area_kitchen>9</area_kitchen>
         <room_count>3</room_count>
-        <price type="per_object" currency="USD">25000</price>
+        <price type="per_object" currency="USD">24500</price>
         <images>
             <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/3814ac8fa38a6297dd3f7bba9a8553fa.jpg</image_url>
             <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/1a463f6de0944087d6b2b9e53b8a6a6f.jpg</image_url>
@@ -5569,7 +5569,7 @@ ID 154&#13;
             <tag>эксклюзив</tag>
         </tags>
         <created_at>2026-10-15T19:22:17+03:00</created_at>
-        <updated_at>2026-11-17T18:18:11+02:00</updated_at>
+        <updated_at>2026-11-24T18:52:12+02:00</updated_at>
     </item>
     <item internal-id="144">
         <status>active</status>
@@ -5720,7 +5720,7 @@ ID 155&#13;
         <area_living>30</area_living>
         <area_kitchen>9</area_kitchen>
         <room_count>2</room_count>
-        <price type="per_object" currency="USD">15000</price>
+        <price type="per_object" currency="USD">14500</price>
         <images>
             <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/335c8e2d07e09b58aeb9088ea8081457.jpg</image_url>
             <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/8c2223e3309cbf33893d2cfc96d5ffd3.jpg</image_url>
@@ -5766,6 +5766,6 @@ ID 155&#13;
             <tag>солнечный</tag>
         </tags>
         <created_at>2026-10-31T19:02:24+02:00</created_at>
-        <updated_at>2026-11-20T17:21:54+02:00</updated_at>
+        <updated_at>2026-11-24T18:39:11+02:00</updated_at>
     </item>
 </response>
