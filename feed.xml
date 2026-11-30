@@ -102,6 +102,104 @@ ID 123&#13;
         <created_at>2026-08-28T19:32:37+03:00</created_at>
         <updated_at>2026-09-08T09:43:45+03:00</updated_at>
     </item>
+    <item internal-id="128">
+        <status>active</status>
+        <is_new_building>0</is_new_building>
+        <article>125</article>
+        <title>Продаж / Квартира / вул. 5-й Зарічний, Покровський, Кривий Ріг</title>
+        <description>Кривий Ріг. Пропонується до продажу простора 3-кімнатна квартира (чешка) в середині мікрорайону Зарічний (5-й Зарічний), Покровський район.&#13;
+&#13;
+Квартира знаходиться на 2 поверсі 9-поверхового будинку. Не кутова, тепла та світла. Продумане планування включає кухню площею 9 м², вікна на дві сторони будинку, окремі лоджію та балкон.&#13;
+Будинок із доглянутою прибудинковою територією та чистим під’їздом. Однією з важливих переваг є стабільне електропостачання - під час аварійних або екстрених відключень світло не вимикають.&#13;
+&#13;
+Квартира з ремонтом меблями та технікой.&#13;
+Встановлено всі необхідні лічильники, є бойлер.&#13;
+&#13;
+Мікрорайон комфортний для проживання та вважається одним із найкращих у місті. Поряд розташовані торговий центр, Терра, супермаркети, магазини, аптеки, медичні заклади, школи, дитячі садки, річка. Зручне транспортне сполучення: неподалік знаходиться зупинка звідки легко дістатися до будь-якої частини міста, в шаговій доступності швидкісний трамвай.&#13;
+&#13;
+Документи повністю підготовлені до продажу, заборгованостей немає.&#13;
+Можливе швидке оформлення угоди.&#13;
+&#13;
+Телефонуйте, щоб домовитися про перегляд: 0971732450&#13;
+ID 125&#13;
+Відеоогляд квартири https://youtu.be/G-sBFoEvdmk</description>
+        <category value="1">Жилая недвижимость</category>
+        <realty_type value="1">Квартира</realty_type>
+        <deal value="1">Продажа</deal>
+        <location>
+            <country value="1">Україна</country>
+            <region value="1658">Днепропетровская область</region>
+            <county value="1753">Криворожский горсовет</county>
+            <city value="1757">Кривой Рог</city>
+            <borough value="1757">Кривой Рог</borough>
+            <district value="7886">Покровский</district>
+            <street value="14267">5-й Заречный</street>
+            <street_type value="street">улица</street_type>
+            <map_lat>47.9991926</map_lat>
+            <map_lng>33.4835523</map_lng>
+            <landmark>5 заречный</landmark>
+            <region_uk value="1658">Дніпропетровська область</region_uk>
+            <county_uk value="1753" visible="1">Криворізька міськрада</county_uk>
+            <city_uk value="1757">Кривий Ріг</city_uk>
+            <borough_uk value="Кривой Рог">Кривий Ріг</borough_uk>
+            <district_uk value="7886">Покровський</district_uk>
+            <street_uk value="14267">5-й Зарічний</street_uk>
+            <street_type_uk value="street">вулиця</street_type_uk>
+        </location>
+        <total_floors>9</total_floors>
+        <floor>2</floor>
+        <area_total>67</area_total>
+        <area_living>47</area_living>
+        <area_kitchen>9</area_kitchen>
+        <room_count>3</room_count>
+        <price type="per_object" currency="USD">40500</price>
+        <images>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/d6452ddbf2982b129536216dd734d16b.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/12a057c4877190b910768bc5f3f9b825.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/5ab842f5c22bf2128905842f11568d20.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/cbde787ffccb30f6ef620a19955f035f.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/cf53225420ad7eff3d2e5018b08dbc4c.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/cbbde3e6655f684a727f8e928dcebd2e.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/f86d215320cbfee5beb7e52a8bb53c85.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/015a1e2986fe847c07637397439c0485.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/3ead73389e7aa329874febe62efdc5d7.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/f16dc4215d238772fa530bef0fd52e88.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/f992ffc1b2b373e0bad1458c24af956f.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/16844bcb8a4c30155809dc428aa85f41.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/a4904b1665018eebd639852d72fcaf9b.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/f4252b6811406b7f8b5408b547dccb09.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/d744d333a761a8d9380da7c009d92964.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/e8ee8bf57e50ebce6dc90705928eba51.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/a16dd4ff7a52f0c83971d31419365097.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/438efe50951d2f5483c8612e9aecff41.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/06250b7c9cc17e83b1fc373f4b41ee29.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/8458bb144badb666ecde29794cef3c19.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/f0a0055c2dc12148651c3879faf66ceb.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/769ba22dfd835ce61cc7b1794c83017c.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/1b12e7a12c45e13c478f029f82282f5a.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/76628eb84185388960ad315347084756.jpg</image_url>
+        </images>
+        <properties>
+            <property attribute="property_2" label="Газ">Есть</property>
+            <property attribute="property_18" label="Ремонт">косметический ремонт</property>
+            <property attribute="property_44" label="тип дополнительный">в рекламе</property>
+            <property attribute="property_52" label="Отопление">централизованное</property>
+            <property attribute="property_59" label="ексклюзив">Да</property>
+        </properties>
+        <user>
+            <email>proekt6@i.ua</email>
+            <name>Андрей</name>
+            <phones>
+                <phone>380971732450</phone>
+            </phones>
+        </user>
+        <tags>
+            <tag>эксклюзив</tag>
+            <tag>5 заречный</tag>
+        </tags>
+        <created_at>2026-08-31T12:42:29+03:00</created_at>
+        <updated_at>2026-10-31T20:09:29+02:00</updated_at>
+    </item>
     <item internal-id="129">
         <status>active</status>
         <is_new_building>0</is_new_building>
@@ -382,6 +480,99 @@ ID 111&#13;
         <created_at>2026-08-06T19:30:45+03:00</created_at>
         <updated_at>2026-10-16T11:08:41+03:00</updated_at>
     </item>
+    <item internal-id="86">
+        <status>active</status>
+        <is_new_building>0</is_new_building>
+        <article>83</article>
+        <title>Продам 1-к квартира на Івана Авраменка (Корнійчука) бульвар Вечірній</title>
+        <description>Продається 1-к квартира на Вечірньому бульварі по вул. Івана Авраменка (Корнійчука).&#13;
+&#13;
+Поверх: 8/9, квартира тепла та не кутова.&#13;
+&#13;
+Планування покращене, функціональне: кімната окремо, великий коридор, затишна кухня, S 35/17/8м2.&#13;
+&#13;
+Стан: житловий; вікна та труби м/п, сантехніка працює, ванна є, залізні вхідні двері, підлога – лінолеум, балкон не засклений.&#13;
+&#13;
+Квартира продається з меблями та технікою.&#13;
+&#13;
+Кондиціонер та бойлер.&#13;
+&#13;
+Лічильники на воду, газ, світло.&#13;
+&#13;
+Теплолічильник на будинку.&#13;
+&#13;
+Поруч є все для комфортного життя.&#13;
+&#13;
+Боргів, прописаних та проблем немає.&#13;
+&#13;
+Зацікавились? Телефонуйте!&#13;
+&#13;
+ ID: 83&#13;
+Є відеоогляд https://youtu.be/MIr6nQzF7X4</description>
+        <category value="1">Жилая недвижимость</category>
+        <realty_type value="1">Квартира</realty_type>
+        <deal value="1">Продажа</deal>
+        <location>
+            <country value="1">Україна</country>
+            <region value="1658">Днепропетровская область</region>
+            <county value="1753">Криворожский горсовет</county>
+            <city value="1757">Кривой Рог</city>
+            <borough value="1757">Кривой Рог</borough>
+            <district value="7887">Саксаганский</district>
+            <street value="7597">Корнейчука</street>
+            <street_type value="street">улица</street_type>
+            <map_lat>47.9361787</map_lat>
+            <map_lng>33.4272532</map_lng>
+            <landmark></landmark>
+            <region_uk value="1658">Дніпропетровська область</region_uk>
+            <county_uk value="1753" visible="1">Криворізька міськрада</county_uk>
+            <city_uk value="1757">Кривий Ріг</city_uk>
+            <borough_uk value="Кривой Рог">Кривий Ріг</borough_uk>
+            <district_uk value="7887">Саксаганський</district_uk>
+            <street_uk value="7597">Корнійчука</street_uk>
+            <street_type_uk value="street">вулиця</street_type_uk>
+        </location>
+        <total_floors>9</total_floors>
+        <floor>8</floor>
+        <area_total>35</area_total>
+        <area_living>17</area_living>
+        <area_kitchen>8</area_kitchen>
+        <room_count>1</room_count>
+        <price type="per_object" currency="USD">10900</price>
+        <images>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/08324a8ece4109ae3e7d80c30e1568c6.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/d685d35bc7af528f740a8c784a067439.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/56d11508969d47b6d780d58c9cccc0aa.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/0a6efb6286e5f6f3fe0d282046ac2833.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/657445529f459871ba1b3da7114f1cf3.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/5e10e83b6e61fb9fa1ecbf3555f80316.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/3311be04dabe6d700475d86830dd3dd4.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/feba70cb83e5e868f3994be590cb86ce.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/92c56a95baf1a27ca0e50f668fd01424.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/10573016f7a0e4eea1eab182ec78562b.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/02ebbadfd1c1fa10173eba539fc68149.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/01b702eef5520314d7321f4f6a7e9d97.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/c6134a112e48449799e13f24fc67285b.jpg</image_url>
+        </images>
+        <properties>
+            <property attribute="property_2" label="Газ">Есть</property>
+            <property attribute="property_18" label="Ремонт">без ремонта</property>
+            <property attribute="property_52" label="Отопление">централизованное</property>
+            <property attribute="property_59" label="ексклюзив">Да</property>
+        </properties>
+        <user>
+            <email>proekt6@i.ua</email>
+            <name>Андрей</name>
+            <phones>
+                <phone>380971732450</phone>
+            </phones>
+        </user>
+        <tags>
+            <tag>эксклюзив</tag>
+        </tags>
+        <created_at>2026-07-15T10:58:45+03:00</created_at>
+        <updated_at>2026-09-24T23:12:18+03:00</updated_at>
+    </item>
     <item internal-id="113">
         <status>active</status>
         <is_new_building>0</is_new_building>
@@ -647,102 +838,6 @@ ID: 33&#13;
         </tags>
         <created_at>2026-05-05T20:49:25+03:00</created_at>
         <updated_at>2026-10-31T20:21:01+02:00</updated_at>
-    </item>
-    <item internal-id="53">
-        <status>active</status>
-        <is_new_building>0</is_new_building>
-        <article>52</article>
-        <title>Продам 2-к квартира чешка на вул Спасівська район Ювілейна</title>
-        <description>Кривий Ріг. Продаж гарної 2-к квартири по вул. Спасівська (Спасская) в районі Ювілейної та Юності.&#13;
-Теплий та міцний будинок (чешка) з повноцінним техповерхом.&#13;
-&#13;
-Квартира розташована на 5/5 поверсі, не кутова, з вікнами на одну сторону.&#13;
-Кімнати окремі, великий коридор та кухня, є балкон. Зроблено кап. ремонт на даху.&#13;
-&#13;
-Стан: житловий, вікна дерево, труби металопластикові.&#13;
-Балкон засклений.&#13;
-Подвійні вхідні двері, залізні та дерев'янні, нові міжкімнатні двері.&#13;
-Сантехніка працює, є ванна.&#13;
-В наявності техніка: бойлер, пральна машинка та холодильник.&#13;
-Газова плита з духовкою.&#13;
-Лічильники на воду, газ, світло (день-ніч).&#13;
-Теплолічильник на будинку.&#13;
-&#13;
-Затишна та світла квартира, чисте та охайне парадне,&#13;
-Адекватні, приємні сусіди, беспечний двір.&#13;
-Будинок ОСББ.&#13;
-Без проблем та боргів, готова до продажу.&#13;
-&#13;
-Дуже зручне місце, поряд школа, новий АТБ безліч корисних невеликих магазинів. Поруч зупинки транспорту.&#13;
-Комфортна та престижна локація.&#13;
-Пропозиція від рієлтора.&#13;
-&#13;
-Зацікавились? Телефонуйте!&#13;
-&#13;
-Запрошую до співпраці власників  нерухомості.&#13;
-Продаю швидко та вигідно. &#13;
-ID 52&#13;
-Є відеоогляд квартири https://youtu.be/wJWpDf5fd3M</description>
-        <category value="1">Жилая недвижимость</category>
-        <realty_type value="1">Квартира</realty_type>
-        <deal value="1">Продажа</deal>
-        <location>
-            <country value="1">Україна</country>
-            <region value="1658">Днепропетровская область</region>
-            <county value="1753">Криворожский горсовет</county>
-            <city value="1757">Кривой Рог</city>
-            <borough value="1757">Кривой Рог</borough>
-            <district value="7887">Саксаганский</district>
-            <street value="7659">Спасская</street>
-            <street_type value="street">улица</street_type>
-            <map_lat>47.9612941</map_lat>
-            <map_lng>33.4290041</map_lng>
-            <landmark>юбилейная</landmark>
-            <region_uk value="1658">Дніпропетровська область</region_uk>
-            <county_uk value="1753" visible="1">Криворізька міськрада</county_uk>
-            <city_uk value="1757">Кривий Ріг</city_uk>
-            <borough_uk value="Кривой Рог">Кривий Ріг</borough_uk>
-            <district_uk value="7887">Саксаганський</district_uk>
-            <street_uk value="7659">Спаська</street_uk>
-            <street_type_uk value="street">вулиця</street_type_uk>
-        </location>
-        <total_floors>5</total_floors>
-        <floor>5</floor>
-        <area_total>49</area_total>
-        <area_living>30</area_living>
-        <area_kitchen>7</area_kitchen>
-        <room_count>2</room_count>
-        <price type="per_object" currency="USD">13000</price>
-        <images>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/a74ffc8e0c850113d5807c289f968e67.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/27cd990c947b66ad9974bd47b5cc0fd0.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/d3d381b44d791bd012c0351a63a187dd.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/ddcae88adf08d003aa8cf3e1bff46b75.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/f20ea914b976a77dca43da9b99590a28.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/94edc696d547f01cbcfdb2709c057447.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/20870ab7abb2d53e4c6b5cda27aa2d8a.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/2337031572402cc0c2044a6198e55696.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/3e67abd3f78c2d0b89f62bb1f86cbf52.jpg</image_url>
-        </images>
-        <properties>
-            <property attribute="property_2" label="Газ">Есть</property>
-            <property attribute="property_18" label="Ремонт">без ремонта</property>
-            <property attribute="property_44" label="тип дополнительный">в рекламе</property>
-            <property attribute="property_52" label="Отопление">централизованное</property>
-            <property attribute="property_59" label="ексклюзив">Да</property>
-        </properties>
-        <user>
-            <email>proekt6@i.ua</email>
-            <name>Андрей</name>
-            <phones>
-                <phone>380971732450</phone>
-            </phones>
-        </user>
-        <tags>
-            <tag>юбилейная</tag>
-        </tags>
-        <created_at>2026-06-24T13:16:54+03:00</created_at>
-        <updated_at>2026-09-10T13:29:33+03:00</updated_at>
     </item>
     <item internal-id="82">
         <status>active</status>
@@ -1416,6 +1511,89 @@ ID 81&#13;
         <created_at>2026-07-13T00:14:36+03:00</created_at>
         <updated_at>2026-09-08T21:14:20+03:00</updated_at>
     </item>
+    <item internal-id="88">
+        <status>active</status>
+        <is_new_building>0</is_new_building>
+        <article>85</article>
+        <title>Продаж 3-кімнатної квартири на Сонячному</title>
+        <description> Продаж затишної 3-кімнатної квартири на Сонячному, (навпроти школи №119)&#13;
+&#13;
+Якщо ви шукаєте комфортну квартиру для сімейного проживання в районі з розвиненою інфраструктурою, цей варіант вартий вашої уваги.&#13;
+&#13;
+Квартира має загальну площу 64 м². Не кутова, тепла й дуже світла. Простора кухня стане чудовим місцем для сімейних вечерь, а з вікон кухні та вітальні відкривається гарний панорамний вид, який не перекривають інші будівлі. Планування практичне: вікна виходять на дві сторони, є окремі балкон і лоджія.&#13;
+&#13;
+Житло повністю готове до проживання. Виконано якісний ремонт, встановлено металопластикові вікна, замінено міжкімнатні двері, встановлено новий кондиціонер. Балкон і лоджія також відремонтовані та засклені сучасними металопластиковими конструкціями.&#13;
+&#13;
+Квартира продається з усіма необхідними меблями та технікою. Новим власникам залишаються нова пральна машина, холодильник із системою No Frost, бойлер, нове ліжко, шафа-купе та повністю облаштована дитяча кімната.&#13;
+&#13;
+Будинок розташований у районі з чудово розвиненою інфраструктурою. У кількох хвилинах пішки знаходяться школи, дитячі садки, супермаркети, магазини та зупинки громадського транспорту.&#13;
+&#13;
+Ця квартира стане відмінним вибором як для комфортного проживання, так і для вигідної здачі в оренду - без необхідності додаткових вкладень.&#13;
+ID 85</description>
+        <category value="1">Жилая недвижимость</category>
+        <realty_type value="1">Квартира</realty_type>
+        <deal value="1">Продажа</deal>
+        <location>
+            <country value="1">Україна</country>
+            <region value="1658">Днепропетровская область</region>
+            <county value="1753">Криворожский горсовет</county>
+            <city value="1757">Кривой Рог</city>
+            <borough value="1757">Кривой Рог</borough>
+            <district value="7887">Саксаганский</district>
+            <street value="14366">Солнечный микрорайон</street>
+            <street_type value="street">улица</street_type>
+            <map_lat>47.9558908</map_lat>
+            <map_lng>33.4454888</map_lng>
+            <landmark>солнечный</landmark>
+            <region_uk value="1658">Дніпропетровська область</region_uk>
+            <county_uk value="1753" visible="1">Криворізька міськрада</county_uk>
+            <city_uk value="1757">Кривий Ріг</city_uk>
+            <borough_uk value="Кривой Рог">Кривий Ріг</borough_uk>
+            <district_uk value="7887">Саксаганський</district_uk>
+            <street_uk value="14366">Сонячний мікрорайон</street_uk>
+            <street_type_uk value="street">вулиця</street_type_uk>
+        </location>
+        <total_floors>9</total_floors>
+        <floor>6</floor>
+        <area_total>64</area_total>
+        <area_living>40</area_living>
+        <area_kitchen>10</area_kitchen>
+        <room_count>3</room_count>
+        <price type="per_object" currency="USD">33000</price>
+        <images>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/3f644a8499304183292a4a3689acf169.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/cb27910dd5b006b1ca32b6c026642019.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/e46bd1f909e71a285284d7348e915807.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/79ab44645101bce37fd5731518a455e9.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/92dd3f6bd0f6720c08ec2134855381c8.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/15d2bce084395be536af33c816b8ada0.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/19fd6c8c97fae10d953d711e2fe80e4c.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/e2085f8eef3b3260aebf483327dc4796.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/2004ec0a9abeb4999b4adf8ee422e729.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/0be62ca3c3faeb3d525254cda6e42f53.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/012d09323b05ac359772ffd28c3c1e32.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/cedd9306667920bfc254db51a455e06b.jpg</image_url>
+        </images>
+        <properties>
+            <property attribute="property_2" label="Газ">Есть</property>
+            <property attribute="property_18" label="Ремонт">косметический ремонт</property>
+            <property attribute="property_44" label="тип дополнительный">в рекламе</property>
+            <property attribute="property_51" label="дополнительно">теневая база</property>
+            <property attribute="property_52" label="Отопление">централизованное</property>
+        </properties>
+        <user>
+            <email>proekt6@i.ua</email>
+            <name>Андрей</name>
+            <phones>
+                <phone>380971732450</phone>
+            </phones>
+        </user>
+        <tags>
+            <tag>солнечный</tag>
+        </tags>
+        <created_at>2026-07-17T12:38:59+03:00</created_at>
+        <updated_at>2026-09-18T12:19:15+03:00</updated_at>
+    </item>
     <item internal-id="89">
         <status>active</status>
         <is_new_building>0</is_new_building>
@@ -1497,201 +1675,6 @@ ID 86 </description>
         </tags>
         <created_at>2026-07-17T13:47:45+03:00</created_at>
         <updated_at>2026-08-08T15:36:04+03:00</updated_at>
-    </item>
-    <item internal-id="93">
-        <status>active</status>
-        <is_new_building>0</is_new_building>
-        <article>90</article>
-        <title> Продам 3-к квартира мікрорайон Сонячний (можна по сертифікату)</title>
-        <description> Продаж 3-кімнатної квартири на Сонячному (Саксаганський район)&#13;
-&#13;
-Пропонується до продажу затишна 3-кімнатна квартира за адресою: мкрн. Сонячний, 11.&#13;
-&#13;
-Квартира в гарному житловому стані, виконаний якісний ремонт. Усі меблі та побутова техніка залишаються новому власнику, тому можна одразу заселятися без додаткових витрат.&#13;
-&#13;
-Уся техніка справна та готова до використання. Квартира дуже тепла, суха, без плісняви та сторонніх запахів. Не кутова. Планування роздільне, одна кімната прохідна. Є засклений балкон із виходом із вітальні.&#13;
-&#13;
-По всій квартирі встановлені металопластикові вікна. Замінені електропроводка, каналізаційні стояки, труби водопостачання та водовідведення. Чавунні радіатори й труби опалення перебувають у гарному стані. Санвузол роздільний. Встановлені всі необхідні лічильники.&#13;
-&#13;
-Будинок обслуговується ЖЕКом. У під'їзді встановлені металопластикові вікна, проживають порядні сусіди. Двір доглянутий, під'їзні шляхи асфальтовані.&#13;
-&#13;
-Квартира без боргів, ніхто не зареєстрований. Документи повністю готові до продажу.&#13;
-&#13;
-Будинок розташований у тихому місці, подалі від проїжджої частини, тому шум транспорту не турбуватиме.&#13;
-&#13;
-Поруч є все необхідне для комфортного життя: річка, супермаркети АТБ і Varus, банк, кафе, лікарня, зупинки громадського транспорту, швидкісний трамвай («метро»), ринок, школа, дитячі садки та різноманітні магазини.&#13;
-&#13;
-Працюємо з державними програмами.&#13;
-&#13;
-Фото квартири по запросу.&#13;
-&#13;
-Телефонуйте, щоб дізнатися більше або домовитися про перегляд!&#13;
-&#13;
-ID 90</description>
-        <category value="1">Жилая недвижимость</category>
-        <realty_type value="1">Квартира</realty_type>
-        <deal value="1">Продажа</deal>
-        <location>
-            <country value="1">Україна</country>
-            <region value="1658">Днепропетровская область</region>
-            <county value="1753">Криворожский горсовет</county>
-            <city value="1757">Кривой Рог</city>
-            <borough value="1757">Кривой Рог</borough>
-            <district value="7887">Саксаганский</district>
-            <street value="14366">Солнечный микрорайон</street>
-            <street_type value="street">улица</street_type>
-            <map_lat>47.9551645</map_lat>
-            <map_lng>33.4483399</map_lng>
-            <landmark>солнечный</landmark>
-            <region_uk value="1658">Дніпропетровська область</region_uk>
-            <county_uk value="1753" visible="1">Криворізька міськрада</county_uk>
-            <city_uk value="1757">Кривий Ріг</city_uk>
-            <borough_uk value="Кривой Рог">Кривий Ріг</borough_uk>
-            <district_uk value="7887">Саксаганський</district_uk>
-            <street_uk value="14366">Сонячний мікрорайон</street_uk>
-            <street_type_uk value="street">вулиця</street_type_uk>
-        </location>
-        <total_floors>9</total_floors>
-        <floor>8</floor>
-        <area_total>64</area_total>
-        <area_living>40</area_living>
-        <area_kitchen>9</area_kitchen>
-        <room_count>3</room_count>
-        <price type="per_object" currency="USD">33000</price>
-        <images>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/e1b1cfafa3b277ac662bc86398b11f6a.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/09f69348267dd16a2b373f895c5c7eef.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/1ce620aec6abcb5f3b8e4aab0dda15c3.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/c2f1ab1a64e4148ddccdbd670c63e5f5.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/96fd2a08529d21abf35272c442742417.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/805cedb92f5ece682d9c58f71f949965.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/66eb06328ca23c546cfaefd0bddf2bf5.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/47a5c329c156a50d6ed56ec697f4af6b.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/07df39dae86eee40fbe41d5e023d34cd.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/5200d10998e19f765122434cd4482668.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/2a36b8d3818a35db2d224af7afd4e867.jpg</image_url>
-        </images>
-        <properties>
-            <property attribute="property_2" label="Газ">Есть</property>
-            <property attribute="property_18" label="Ремонт">косметический ремонт</property>
-            <property attribute="property_51" label="дополнительно">теневая база</property>
-            <property attribute="property_52" label="Отопление">централизованное</property>
-        </properties>
-        <user>
-            <email>proekt6@i.ua</email>
-            <name>Андрей</name>
-            <phones>
-                <phone>380971732450</phone>
-            </phones>
-        </user>
-        <tags>
-            <tag>солнечный</tag>
-        </tags>
-        <created_at>2026-07-25T19:47:32+03:00</created_at>
-        <updated_at>2026-08-09T21:07:38+03:00</updated_at>
-    </item>
-    <item internal-id="98">
-        <status>active</status>
-        <is_new_building>0</is_new_building>
-        <article>95</article>
-        <title>Продається  3х кімнатна квартира з ремонтом на мкр Гірницький</title>
-        <description> Простора 3-кімнатна квартира на м-ні Гірницький - готова до комфортного життя!&#13;
-&#13;
-Пропонується до продажу затишна трикімнатна квартира загальною площею 66 м², розташована на 5-му поверсі 9-поверхового будинку.&#13;
-&#13;
-Продумане планування забезпечує максимальний комфорт: усі кімнати ізольовані.&#13;
- Світла вітальня облаштована шкіряним диваном і кріслами, а також має вихід на лоджію з місткою шафою.&#13;
-&#13;
-Дві окремі спальні повністю готові до використання. Перша обладнана великим двоспальним ліжком, місткими шафами та виходом на простору лоджію з ламінованою підлогою й додатковими місцями для зберігання. Друга спальня укомплектована розкладним диваном і шафою для одягу. Стіни житлових кімнат і коридору оздоблені якісними шпалерами.&#13;
-&#13;
-Кухня площею 9 м² повністю мебльована та оснащена всією необхідною технікою: варильною поверхнею, духовою шафою, витяжкою, двокамерним холодильником, повнорозмірною посудомийною машиною та мікрохвильовою піччю. Робочу зону оформлено сучасним скіналі із загартованого скла. Для чистої питної води встановлена система зворотного осмосу.&#13;
-&#13;
-У квартирі виконано якісне оздоблення: на кухні та у ванній кімнаті покладено плитку, у житлових кімнатах, коридорі й лоджіях — ламінат. Натяжні стелі створюють сучасний вигляд інтер'єру. Встановлені металопластикові вікна з якісними склопакетами KBE.&#13;
-&#13;
-Санвузол роздільний, облицьований плиткою, сантехніка повністю справна. Новим власникам залишається пральна машина.&#13;
-&#13;
-Оселя доглянута, тепла, світла та охайна. Квартира не потребує жодних додаткових вкладень - можна одразу заїжджати та жити. Під'їзд чистий, будинок доглянутий, сусіди спокійні та привітні.&#13;
-&#13;
-Локація - одна з головних переваг. У кількох хвилинах ходьби знаходяться зупинки громадського транспорту, школи, дитячі садки, ринок, супермаркети, продуктові магазини, поштові відділення та банківські установи. Усе необхідне для комфортного повсякденного життя розташоване у пішій доступності.&#13;
-&#13;
- Квартиру можна придбати за державною програмою «єВідновлення».&#13;
-ID 95&#13;
-Відеоогляд https://youtu.be/cPjTLZ1ZCYQ</description>
-        <category value="1">Жилая недвижимость</category>
-        <realty_type value="1">Квартира</realty_type>
-        <deal value="1">Продажа</deal>
-        <location>
-            <country value="1">Україна</country>
-            <region value="1658">Днепропетровская область</region>
-            <county value="1753">Криворожский горсовет</county>
-            <city value="1757">Кривой Рог</city>
-            <borough value="1757">Кривой Рог</borough>
-            <district value="7887">Саксаганский</district>
-            <street value="14367">Горняцкий микрорайон</street>
-            <street_type value="street">улица</street_type>
-            <map_lat>47.9657305</map_lat>
-            <map_lng>33.4543096</map_lng>
-            <landmark>горняцкий</landmark>
-            <region_uk value="1658">Дніпропетровська область</region_uk>
-            <county_uk value="1753" visible="1">Криворізька міськрада</county_uk>
-            <city_uk value="1757">Кривий Ріг</city_uk>
-            <borough_uk value="Кривой Рог">Кривий Ріг</borough_uk>
-            <district_uk value="7887">Саксаганський</district_uk>
-            <street_uk value="14367">Гірницький мікрорайон</street_uk>
-            <street_type_uk value="street">вулиця</street_type_uk>
-        </location>
-        <total_floors>9</total_floors>
-        <floor>6</floor>
-        <area_total>66</area_total>
-        <area_living>40</area_living>
-        <area_kitchen>9</area_kitchen>
-        <room_count>3</room_count>
-        <price type="per_object" currency="USD">45000</price>
-        <images>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/b69e3c473a3304388df63d3f79ceb01a.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/e6bbcd12bee67c0a17d24d5e497b6e0f.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/49344387837441b271ad76c1de98c685.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/bb9de89ad3181c38a7e3df08ba8963ef.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/50836d0b39a4926de29d6a693cb1a8ed.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/77eaa81e49f69fa71dd3b66636d10bbc.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/93b2fd89f3731b95af5ca014027e57a7.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/24258f4eb40867784695f2681057cd65.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/b20150d84db389579d9f21fc82ada94a.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/4d5692c8d01975e0688dc819fbedef55.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/a79b4528ab4cb1d8d6acae5e04f9a547.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/3722ec307579770968c96448f42b6209.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/6915fd982897b0d8324ad6e2491f5d61.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/e6fb15c371f9dc7478fc8dde7a534d29.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/65aeab04d82121fbef480fc0774b6bf1.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/894f91270bea484fb8b70d9964c4b738.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/5aefb41d48a7f3812e3c62a9aee6a199.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/ed83b5e6bcdfcb3eb50fdcfa8b7e8031.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/1659538f392ecb128abd319c7ad743a5.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/a9f2969d689de74097d751a9fdb86620.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/b9c52be44e680c7ddb7cd95152563caf.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/5d61b7dd4b36639126d4fede3e9318f5.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/c21310410a098bc8da07e0e3d02e4c3c.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/69819f7a6d9dbd86583bbb89d8e1a816.jpg</image_url>
-        </images>
-        <properties>
-            <property attribute="property_2" label="Газ">Есть</property>
-            <property attribute="property_18" label="Ремонт">евроремонт</property>
-            <property attribute="property_44" label="тип дополнительный">в рекламе</property>
-            <property attribute="property_51" label="дополнительно">теневая база</property>
-            <property attribute="property_52" label="Отопление">централизованное</property>
-        </properties>
-        <user>
-            <email>proekt6@i.ua</email>
-            <name>Андрей</name>
-            <phones>
-                <phone>380971732450</phone>
-            </phones>
-        </user>
-        <tags>
-            <tag>горняцкий</tag>
-        </tags>
-        <created_at>2026-07-26T16:05:56+03:00</created_at>
-        <updated_at>2026-09-11T19:24:25+03:00</updated_at>
     </item>
     <item internal-id="106">
         <status>active</status>
@@ -1968,37 +1951,28 @@ ID 79&#13;
         <created_at>2026-07-09T12:24:39+03:00</created_at>
         <updated_at>2026-09-11T19:36:07+03:00</updated_at>
     </item>
-    <item internal-id="85">
+    <item internal-id="30">
         <status>active</status>
         <is_new_building>0</is_new_building>
-        <article>82</article>
-        <title>Продам 1-к квартиру ремонт на Східному 1 по вул Симонова</title>
-        <description>Кривий Ріг. Продається 1-к квартира з ремонтом на Східному 1 по вул. 21-ї бригади Національної гвардії (Сімонова)&#13;
+        <article>30</article>
+        <title>Продаж 2-к квартири на Степана Тільги Соцмісто Восход Стрельнікова Революционная</title>
+        <description>Продам затишну 2 кімнатну квартиру в районі Соцміста (Восход).&#13;
 &#13;
-Поверх: 4/9, квартира тепла та не кутова&#13;
+Гарний стан, функціональне планування. Квартира тепла, не кутова, кімнати роздільні. &#13;
+Площа: 45/27/6 м.&#13;
 &#13;
-Планування функціональне: кімната окремо, невеликий коридор, затишна кухня&#13;
+Зроблено ремонт: вікна та труби м/п, нова сантехніка, ванна та туалет в кахлі, поміняні двері, залізні вхідні двері, підлога лінолеум та плитка, балкон обшитий засклений м/п.&#13;
+Газова колонка-автомат. Кондиціонер.&#13;
 &#13;
-Стан: Якісний ремонт; нова проводка, вікна та труби м/п, натяжні стелі, нова сантехніка, душова кабінка, санвузол у кахлі (не дороблено, матеріал для завершення є), залізні вхідні двері, підлога – ламінат та плитка, балкон засклений та обшитий м/п&#13;
+Залишаємо вбудовану кухню та всі меблі та техніку. У квартирі встановлені лічильники на воду, газ, світло. На будинку теплолічильник.&#13;
 &#13;
-Квартира з вбудованими меблями на кухні&#13;
+Боргів та проблем немає. Центр міста, поруч є ВСЕ для комфортного життя.&#13;
 &#13;
-Кондиціонер та бойлер&#13;
-&#13;
-Лічильники на воду, світло&#13;
-&#13;
-Теплолічильник на будинку&#13;
-&#13;
-Поруч: Все для комфортного життя&#13;
-&#13;
-Прописаних та проблем немає.&#13;
-&#13;
-Пропозиція від рієлтора.&#13;
-&#13;
-Зацікавились? Телефонуйте! 0971732450&#13;
-&#13;
-ID 82&#13;
-Є відеоогляд https://youtu.be/TzmjcX2-c24</description>
+Зацікавились? Телефонуйте.&#13;
+Запрошую до співпраці власників нерухомості!&#13;
+Продаю швидко та вигідно.&#13;
+ID 30&#13;
+Є відеоогляд квартири https://youtu.be/pm7gLH27E9c</description>
         <category value="1">Жилая недвижимость</category>
         <realty_type value="1">Квартира</realty_type>
         <deal value="1">Продажа</deal>
@@ -2009,118 +1983,48 @@ ID 82&#13;
             <city value="1757">Кривой Рог</city>
             <borough value="1757">Кривой Рог</borough>
             <district value="7883">Долгинцевский</district>
-            <street value="">Симонова</street>
+            <street value="7495">Революционная</street>
             <street_type value="street">улица</street_type>
-            <map_lat>47.9385408</map_lat>
-            <map_lng>33.445722</map_lng>
-            <landmark>Восточный 1</landmark>
+            <map_lat>47.8978415</map_lat>
+            <map_lng>33.4099564</map_lng>
+            <landmark>соцгород</landmark>
             <region_uk value="1658">Дніпропетровська область</region_uk>
             <county_uk value="1753" visible="1">Криворізька міськрада</county_uk>
             <city_uk value="1757">Кривий Ріг</city_uk>
             <borough_uk value="Кривой Рог">Кривий Ріг</borough_uk>
             <district_uk value="7883">Довгинцівський</district_uk>
+            <street_uk value="7495">Революційна</street_uk>
+            <street_type_uk value="street">вулиця</street_type_uk>
         </location>
-        <total_floors>9</total_floors>
-        <floor>4</floor>
-        <area_total>32</area_total>
-        <area_living>17</area_living>
-        <area_kitchen>7.5</area_kitchen>
-        <room_count>1</room_count>
-        <price type="per_object" currency="USD">13000</price>
+        <total_floors>5</total_floors>
+        <floor>5</floor>
+        <area_total>45</area_total>
+        <area_living>27</area_living>
+        <area_kitchen>6</area_kitchen>
+        <room_count>2</room_count>
+        <price type="per_object" currency="USD">20000</price>
         <images>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/3726d9a9ae42898817d71ade487731da.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/c81ed3df67e812a7f36c7645385728f6.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/e3ca786414737a56abacb3860a658314.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/ac2b174c36f9a7f1e61a7a77ab3deba2.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/0355e2f0ddb400415eeec7fb44112d96.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/db79dd58d458bb9212d3e1ffcc3bd209.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/3c1e5a65ea155e381bfb2670504be648.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/ca9ec2bbaca74ec9285a11b463d20a81.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/eb5b8368c9a0c6a244cf9478a6e8a2e7.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/bb30962caae123398f7c74f77088ef89.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/8dc35a95d91b0d4ae6eb04d37e7e9b57.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/34609907f81c73059f0d2ae1e8f6278d.jpg</image_url>
-        </images>
-        <properties>
-            <property attribute="property_18" label="Ремонт">косметический ремонт</property>
-            <property attribute="property_52" label="Отопление">централизованное</property>
-            <property attribute="property_59" label="ексклюзив">Да</property>
-        </properties>
-        <user>
-            <email>proekt6@i.ua</email>
-            <name>Андрей</name>
-            <phones>
-                <phone>380971732450</phone>
-            </phones>
-        </user>
-        <tags>
-            <tag>восточный 1</tag>
-        </tags>
-        <created_at>2026-07-14T17:37:54+03:00</created_at>
-        <updated_at>2026-10-08T15:16:07+03:00</updated_at>
-    </item>
-    <item internal-id="2">
-        <status>active</status>
-        <is_new_building>0</is_new_building>
-        <article>2</article>
-        <title>Продається 1-к квартира з ремонтом на Східному 1 </title>
-        <description>Продається 1-к квартира з ремонтом на Східному 1 по вул. 21-ї бригади Національної гвардії (Сімонова) &#13;
-&#13;
-Поверх: 7/9, квартира тепла та не кутова &#13;
-Планування функціональне: кімната окремо ️, невеликий коридор , затишна кухня ️&#13;
-&#13;
-Стан: Косметичний ремонт ️ вікна та труби м/п, натяжні стелі, нова сантехніка, ванна, , залізні вхідні двері , підлога – лінолеум.&#13;
-Квартира з меблями на кухні️ бойлер &#13;
-Лічильники на воду , світло &#13;
-Теплолічильник на будинку ️&#13;
-Поруч: Все для комфортного життя &#13;
-ID 2&#13;
-Є відеоогляд https://youtube.com/shorts/qXMONRB0g4c</description>
-        <category value="1">Жилая недвижимость</category>
-        <realty_type value="1">Квартира</realty_type>
-        <deal value="1">Продажа</deal>
-        <location>
-            <country value="1">Україна</country>
-            <region value="1658">Днепропетровская область</region>
-            <county value="1753">Криворожский горсовет</county>
-            <city value="1757">Кривой Рог</city>
-            <borough value="1757">Кривой Рог</borough>
-            <district value="7883">Долгинцевский</district>
-            <street value="">Симонова</street>
-            <street_type value="street">улица</street_type>
-            <map_lat>47.9396281</map_lat>
-            <map_lng>33.4453062</map_lng>
-            <apartment>91</apartment>
-            <landmark>Восточный 1</landmark>
-            <region_uk value="1658">Дніпропетровська область</region_uk>
-            <county_uk value="1753" visible="1">Криворізька міськрада</county_uk>
-            <city_uk value="1757">Кривий Ріг</city_uk>
-            <borough_uk value="Кривой Рог">Кривий Ріг</borough_uk>
-            <district_uk value="7883">Довгинцівський</district_uk>
-        </location>
-        <total_floors>9</total_floors>
-        <floor>7</floor>
-        <area_total>32</area_total>
-        <area_living>17</area_living>
-        <area_kitchen>7</area_kitchen>
-        <room_count>1</room_count>
-        <price type="per_object" currency="USD">10500</price>
-        <images>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/8e4699b589abeeaa923c14c4ff0c052f.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/4c0b3ca6915480dd40bddc5460ba4890.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/4576f733f91ea2edc7e4ffc4f94f3843.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/c98a20ee2a674cbf65acba8dec03b3b5.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/e18508068e7151ba5f42f9756b23a2fd.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/25d183a26ff6f7d52356faa92014286a.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/83f9d05bf58827325ac666145d978129.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/58f90c8f628a80d38fbd00c69975ac7a.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/4279b0e5c4038ce2dd1838fd0a4a6a0c.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/73268cb8f56419ed6c79cdc48732d1f7.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/00171abb90ad957417a485184914781b.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/36b03e714f8da90796ac8df3102cef55.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/2ae3d5e087cebfd9b3c0496549598eb5.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/076cce8664150c26386f0a08d2fa0c51.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/5b5b54d4cad7da0307de50b54777099b.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/fc61ad69d0d6d6edd050f484e5c9f21b.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/04aa8139d56aa6ffdbe2b03e0626d813.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/ddda1783059b952cde845bc1b4c883cf.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/6e38b1b24d5a1f5776d956d060bc4d65.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/ec6e9436b23bddc5c3b40e33bcb21223.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/f0d2b49d6a0e588b519ab29b2e7a5613.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/5dc9d6e9922edf4c5e40213d209c330e.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/977ee02b01b7193cec45e3acfe727f89.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/d9d30779f036f59ede5ab924e016f300.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/046b0a4d3dfbad8f95accc8bf2c90d7f.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/06cd1573f438cb823fdea91608f045fb.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/03cd320f123de9261dcd822b3f995e8d.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/55171975d4f12ee142c591ce71b653f0.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/1f84a67d7cc56286d72b96c71c3d1dcf.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/c40b2a10812da35085605f078ea53ccf.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/45f6ef798b12f7742ba7d4bc61bd0817.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/d4c10c76fe527f7929fe5c65ae5f88b1.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/7cbace3147007a98bc5e74d93edb0312.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/754df8f8191ec7b96feccf20630c7e1d.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/fc292e4f506f9cac18d4c3327d08ab06.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/f3ee099d024e9793e29ccff0e57d4b5a.jpg</image_url>
         </images>
         <properties>
             <property attribute="property_2" label="Газ">Есть</property>
@@ -2138,10 +2042,10 @@ ID 2&#13;
         </user>
         <tags>
             <tag>эксклюзив</tag>
-            <tag>восточный 1</tag>
+            <tag>тильги</tag>
         </tags>
-        <created_at>2026-04-08T11:43:37+03:00</created_at>
-        <updated_at>2026-09-15T09:55:38+03:00</updated_at>
+        <created_at>2026-04-26T17:02:59+03:00</created_at>
+        <updated_at>2026-09-10T13:35:57+03:00</updated_at>
     </item>
     <item internal-id="42">
         <status>active</status>
@@ -2428,6 +2332,97 @@ ID 128&#13;
         </tags>
         <created_at>2026-09-15T17:36:33+03:00</created_at>
         <updated_at>2026-09-15T17:45:11+03:00</updated_at>
+    </item>
+    <item internal-id="23">
+        <status>active</status>
+        <is_new_building>0</is_new_building>
+        <article>23</article>
+        <title>Продаж 2 кімнатна квартира на Ювілейній по вул Спасівська (Спасская)</title>
+        <description>Кривий Ріг. Пропозиція продажу просторої 2 кімнатної квартири на Ювілейній, по вулиці Спасівська, в Саксаганському районі, з чудовим видом на місто.&#13;
+Пропонуємо гарну 2-кімнатну квартиру на 7-му поверсі 9-ти поверхового будинку в географічному центрі міста.&#13;
+Площа: загальна 45 м, житлова 27 м, кухня 7 м.&#13;
+Не кутова, тепла, одностороння, кімнати роздільні, є велика лоджія.&#13;
+Квартира в житловому стані, м/п вікна та труби.&#13;
+Лічильники на світло, газ та тепловий облік на будинок&#13;
+В будинку гарно працюють нові ліфти. Опалення є!&#13;
+Приємний бонус - власна міжповерхова кладовка.&#13;
+&#13;
+Зручна та престижна локація з розвинутою інфраструктурою: поряд Торговий будинок, Варус, АТБ, Нова пошта, школа, дитячі садки, супермаркети, зупинки.&#13;
+Розв'язка транспорту в усі напрямки міста.&#13;
+&#13;
+Ця квартира - чудова можливість для тих, хто шукає комфортне житло в гарному, крутому районі.&#13;
+Для отримання додаткової інформації або для запису на перегляд, будь ласка, телефонуйте.&#13;
+ID 23&#13;
+Є відеоогляд https://youtu.be/gLbTmal8fvE</description>
+        <category value="1">Жилая недвижимость</category>
+        <realty_type value="1">Квартира</realty_type>
+        <deal value="1">Продажа</deal>
+        <location>
+            <country value="1">Україна</country>
+            <region value="1658">Днепропетровская область</region>
+            <county value="1753">Криворожский горсовет</county>
+            <city value="1757">Кривой Рог</city>
+            <borough value="1757">Кривой Рог</borough>
+            <district value="7887">Саксаганский</district>
+            <street value="7659">Спасская</street>
+            <street_type value="street">улица</street_type>
+            <map_lat>47.9606554</map_lat>
+            <map_lng>33.4387677</map_lng>
+            <apartment>66</apartment>
+            <landmark>юбилейная</landmark>
+            <region_uk value="1658">Дніпропетровська область</region_uk>
+            <county_uk value="1753" visible="1">Криворізька міськрада</county_uk>
+            <city_uk value="1757">Кривий Ріг</city_uk>
+            <borough_uk value="Кривой Рог">Кривий Ріг</borough_uk>
+            <district_uk value="7887">Саксаганський</district_uk>
+            <street_uk value="7659">Спаська</street_uk>
+            <street_type_uk value="street">вулиця</street_type_uk>
+        </location>
+        <total_floors>9</total_floors>
+        <floor>7</floor>
+        <area_total>45</area_total>
+        <area_living>27</area_living>
+        <area_kitchen>7</area_kitchen>
+        <room_count>2</room_count>
+        <price type="per_object" currency="USD">17000</price>
+        <images>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/78241c964ae65780daaf2d28b4cde573.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/90059809a04234b46938c8771b10eabd.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/d453fd87e58a2f7fa112243b6cf7f11b.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/0e60d6740b59967a948f1ce1c850f275.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/b8f3b1d38c48291096b860ed5a38d897.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/80577e188bd95b2cd25a3481b4f5f64a.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/251598f5d07d39e1f7bd59190922ba28.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/c272f728bd589f5f2d8562485f9ff22e.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/13bc49f7e4de79722bf28bdb305f7248.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/fb72e41b8a166598061565e95d24a25d.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/3f3d85b39fde8f2793ca8edc38233a33.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/17b49d90ffbebb2616cc731d3af159f8.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/5ce0695c30e63c053f8c8b7b69b0f7af.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/12908fd41bae0737a4689042736bb2ad.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/fb5aa5ba5f2ae829490d79e041c76728.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/7640ecd9b13bb11ee8a68b30fdcdb569.jpg</image_url>
+        </images>
+        <properties>
+            <property attribute="property_2" label="Газ">Есть</property>
+            <property attribute="property_18" label="Ремонт">косметический ремонт</property>
+            <property attribute="property_44" label="тип дополнительный">в рекламе</property>
+            <property attribute="property_52" label="Отопление">централизованное</property>
+            <property attribute="property_59" label="ексклюзив">Да</property>
+        </properties>
+        <user>
+            <email>proekt6@i.ua</email>
+            <name>Андрей</name>
+            <phones>
+                <phone>380971732450</phone>
+            </phones>
+        </user>
+        <tags>
+            <tag>юбилейная</tag>
+            <tag>эксклюзив</tag>
+        </tags>
+        <created_at>2026-04-19T12:00:12+03:00</created_at>
+        <updated_at>2026-09-15T18:17:07+03:00</updated_at>
     </item>
     <item internal-id="74">
         <status>active</status>
@@ -2815,31 +2810,73 @@ ID 121&#13;
         <created_at>2026-08-14T20:35:52+03:00</created_at>
         <updated_at>2026-09-15T20:23:55+03:00</updated_at>
     </item>
-    <item internal-id="29">
+    <item internal-id="133">
         <status>active</status>
         <is_new_building>0</is_new_building>
-        <article>29</article>
-        <title>Продаж 3-к квартира ремонт меблі техніка Космонавтів поруч Вечірній Авраменка Володимира Великого Східний Павла Глазового</title>
-        <description>Кривий Ріг. Продається видова 3 кімнатна квартира з ремонтом меблями та технікою &#13;
+        <article>130</article>
+        <title>Продаж / Квартира / вул. 5-й Зарічний, Покровський, Кривий Ріг</title>
+        <description>Кривий Ріг. 5-й Зарічний, Бродвей - продається затишна видова 3-кімнатна квартира&#13;
 &#13;
-Стан: Якісний євроремонт; нова проводка, вікна та труби м/п, натяжні стелі, нова сантехніка, ванна у кахлі, залізні вхідні двері, підлога ламінат та плитка, балкон засклений та обшитий м/п.&#13;
+Пропонується простора 3-кімнатна квартира з покращеним плануванням у комфортному районі міста.&#13;
 &#13;
-Квартира з новими меблями та технікою. Бойлер. Утеплена ззовні.&#13;
+Основні характеристики:&#13;
 &#13;
-Лічильники на воду, газ, світло.&#13;
-Теплолічильник на будинку.&#13;
-Поруч: Є все для комфортного життя.&#13;
-Супермаркети та безліч магазинів.&#13;
-Гарна транспортна розв'язка, поблизу зупинки та станція метро.&#13;
+3 кімнати, усі роздільні, квартира на дві сторони.&#13;
 &#13;
-Боргів та проблем немає.&#13;
+Виконано ремонт.&#13;
 &#13;
-Зацікавились? Телефонуйте!&#13;
+Велика кухня з меблями та технікою.&#13;
 &#13;
-Запрошую до співпраці власників нерухомості! Продаю швидко та вигідно.&#13;
+Сумісний санвузол із ремонтом.&#13;
 &#13;
-ID 29&#13;
-Є відеоогляд https://youtu.be/DFdy8-ZmM-c</description>
+Душова кабіна, бойлер та сушарка.&#13;
+&#13;
+Два балкони:&#13;
+&#13;
+перший - після ремонту, обшитий та засклений металопластиковими вікнами;&#13;
+&#13;
+другий - після ремонту, утеплений, обшитий, із теплою підлогою.&#13;
+&#13;
+У квартирі залишаються всі меблі та техніка.&#13;
+&#13;
+Ремонт та комунікації:&#13;
+&#13;
+Металопластикові вікна та труби.&#13;
+&#13;
+Нова електропроводка.&#13;
+&#13;
+Підлога - лінолеум.&#13;
+&#13;
+Чавунні радіатори.&#13;
+&#13;
+Лічильники на воду, газ та електроенергію.&#13;
+&#13;
+Теплолічильник на будинок.&#13;
+&#13;
+Будинок ОСББ.&#13;
+&#13;
+Переваги району:&#13;
+5-й Зарічний - один із найзеленіших та екологічно комфортних районів Кривого Рогу. Поруч річка, зелена зона, чисте повітря та все необхідне для комфортного життя.&#13;
+&#13;
+У пішій доступності:&#13;
+&#13;
+дитячі садки та школи;&#13;
+&#13;
+супермаркети «Терра», «АТБ», «Варус»;&#13;
+&#13;
+«Будмаркет 33м²» та інші магазини;&#13;
+&#13;
+зупинки громадського транспорту;&#13;
+&#13;
+станція швидкісного трамвая.&#13;
+&#13;
+Квартира повністю готова до проживання - меблі та техніка залишаються.&#13;
+&#13;
+Зацікавились? Телефонуйте, та записуйтесь на перегляд.&#13;
+&#13;
+Запрошую до співпраці власників нерухомості. Допоможу швидко та вигідно продати вашу нерухомість.&#13;
+ID 130&#13;
+Є відеоогляд https://youtu.be/GZk3O3ZDp1g</description>
         <category value="1">Жилая недвижимость</category>
         <realty_type value="1">Квартира</realty_type>
         <deal value="1">Продажа</deal>
@@ -2849,55 +2886,56 @@ ID 29&#13;
             <county value="1753">Криворожский горсовет</county>
             <city value="1757">Кривой Рог</city>
             <borough value="1757">Кривой Рог</borough>
-            <district value="7887">Саксаганский</district>
-            <street value="7501">Космонавтов</street>
+            <district value="7886">Покровский</district>
+            <street value="14267">5-й Заречный</street>
             <street_type value="street">улица</street_type>
-            <map_lat>47.9406492</map_lat>
-            <map_lng>33.425417</map_lng>
-            <apartment>33</apartment>
-            <landmark></landmark>
+            <map_lat>47.9974309</map_lat>
+            <map_lng>33.4842454</map_lng>
+            <landmark>5 заречный</landmark>
             <region_uk value="1658">Дніпропетровська область</region_uk>
             <county_uk value="1753" visible="1">Криворізька міськрада</county_uk>
             <city_uk value="1757">Кривий Ріг</city_uk>
             <borough_uk value="Кривой Рог">Кривий Ріг</borough_uk>
-            <district_uk value="7887">Саксаганський</district_uk>
-            <street_uk value="7501">Космонавтів</street_uk>
+            <district_uk value="7886">Покровський</district_uk>
+            <street_uk value="14267">5-й Зарічний</street_uk>
             <street_type_uk value="street">вулиця</street_type_uk>
         </location>
         <total_floors>9</total_floors>
         <floor>9</floor>
-        <area_total>59</area_total>
-        <area_living>37</area_living>
+        <area_total>62</area_total>
+        <area_living>40</area_living>
         <area_kitchen>9</area_kitchen>
         <room_count>3</room_count>
-        <price type="per_object" currency="USD">50000</price>
+        <price type="per_object" currency="USD">30000</price>
         <images>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/8399fd06ede05cf66ae1fca7380066d1.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/68852c45a348c0460ab81ee1e494c8dd.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/b956108c454e1597bb194ed42111fe66.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/ca27c19194f116b0a2f78af910175456.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/b125b9ac4f41eadc07d8ea2c24c7187c.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/bf3a038da42123cf067282dcfd60fde3.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/3f0b27045e0573516d2f218c60e96585.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/cd8ca6af1377656e62a4357a307940ec.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/d6f22788ad9beaf7757824b6eb950a32.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/2818bc60fd71ac20a2e85e0fa2f292d9.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/1e5781dcbc8f42bfd2ae2059b2c42f6e.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/15fb77cdc77b82c008df77943025a531.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/aa60eedb9fba04ceac933bb7c55c4f8e.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/641d74fc5b38f74172659d12dc3ac0d7.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/354b1dd2e1a9a1361207ab869357d313.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/4fbc2f98f440b148dacfc3a69e5604f9.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/64f3d1dfb8f7983b5a81810e1734c14d.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/eba8829a462d9ad73f025f53a0ebcc60.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/d5fe7e79d62fa37957b92e2112a6597b.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/f3d0fe6f6e10dfbdbb4b58cbb13418ee.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/e4d53c5e5f761668e6103c9f3b945460.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/c537bc7bfa5e09bcc3e0d94301d2c172.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/6db6ad3260829695accc896774ffdf76.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/9eebd4d5458061cc52cba976a81b150e.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/2f19fd6cea305d8d73c5f664349eaf6f.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/e0877ad78246b88bb4aca678647c8db4.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/db5413010bf3d6b57e30cc8c66974b14.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/43bc60d2fbbe6401bc238ad09d8139fd.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/e9ecf8ffe1b5440eabbb700e9baa1507.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/8a521d6838aeb00e8243e09e7f59b52c.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/60e2aae516e6b0969ed70b1ddb85da8c.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/14ffb83671899ce60d273b9fd2db4d8c.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/b0d691699e3b16af07f4360d0308a49d.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/5260c87bc4600cc86e8853c587b99ce4.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/4c8ccf1db7109023c685d0b9441c4972.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/67b359e1eda3eff7219a048e018081cd.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/08580605b340a885f9a566e353410576.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/8c1c7056b961e8331790f8837459baf6.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/47d60307fa3122a8c989fa3c92438bf2.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/37f13dcdc67366e342f584db1769ecff.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/df0df2a0c84c036cd55e7de2dcc6268a.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/89802b91f6f88f0eba0509d976e72ee5.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/5086ec10971c525445195b7b09affb3d.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/ce527428fefb80f916eb58c2c1935ed9.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/bf393c2b9cce214bfee7a466b8378a75.jpg</image_url>
         </images>
         <properties>
             <property attribute="property_2" label="Газ">Есть</property>
-            <property attribute="property_18" label="Ремонт">евроремонт</property>
-            <property attribute="property_44" label="тип дополнительный">в рекламе</property>
+            <property attribute="property_18" label="Ремонт">косметический ремонт</property>
             <property attribute="property_52" label="Отопление">централизованное</property>
             <property attribute="property_59" label="ексклюзив">Да</property>
         </properties>
@@ -2909,11 +2947,98 @@ ID 29&#13;
             </phones>
         </user>
         <tags>
-            <tag>эксклюзив</tag>
-            <tag>космонавтов</tag>
+            <tag>5 заречный</tag>
         </tags>
-        <created_at>2026-04-23T18:52:34+03:00</created_at>
-        <updated_at>2026-09-15T21:33:37+03:00</updated_at>
+        <created_at>2026-09-15T21:07:12+03:00</created_at>
+        <updated_at>2026-09-15T21:16:12+03:00</updated_at>
+    </item>
+    <item internal-id="134">
+        <status>active</status>
+        <is_new_building>0</is_new_building>
+        <article>131</article>
+        <title>Продаж / Квартира / вул. Ватутина (Федора Караманіц), Покровський, Кривий Ріг</title>
+        <description>Продам затишну 3-х кімнатну квартиру на 129 кварталі по вул. Федора Караманіц (Ватутина).&#13;
+Квартира світла та тепла, одна кімната прохідна, санвузол окремо, є дві великі лоджії.&#13;
+Квартира в житловому стані. Площа: 65/45/7м2&#13;
+Установлений бойлер.&#13;
+У квартирі встановлені лічильники на воду /газ/світло. На будинку теплолічильник.&#13;
+Хороше місце розташування будинку. Поруч дитсадок, школа, у кроковій доступності АТБ, Терра, безліч інших магазинів, зупинки транспорту, паркова зона, річка.&#13;
+Зацікавились? Телефонуйте, та записуйтесь на перегляд.&#13;
+Запрошую до співпраці власників нерухомості!&#13;
+Продаю швидко та вигідно!&#13;
+ID 131&#13;
+Є відеоогляд https://youtu.be/ucS0ZSr2dEo</description>
+        <category value="1">Жилая недвижимость</category>
+        <realty_type value="1">Квартира</realty_type>
+        <deal value="1">Продажа</deal>
+        <location>
+            <country value="1">Україна</country>
+            <region value="1658">Днепропетровская область</region>
+            <county value="1753">Криворожский горсовет</county>
+            <city value="1757">Кривой Рог</city>
+            <borough value="1757">Кривой Рог</borough>
+            <district value="7886">Покровский</district>
+            <street value="7520">Ватутина</street>
+            <street_type value="street">улица</street_type>
+            <map_lat>48.0089595</map_lat>
+            <map_lng>33.4853663</map_lng>
+            <landmark>129 квартал</landmark>
+            <region_uk value="1658">Дніпропетровська область</region_uk>
+            <county_uk value="1753" visible="1">Криворізька міськрада</county_uk>
+            <city_uk value="1757">Кривий Ріг</city_uk>
+            <borough_uk value="Кривой Рог">Кривий Ріг</borough_uk>
+            <district_uk value="7886">Покровський</district_uk>
+            <street_uk value="7520">Ватутіна</street_uk>
+            <street_type_uk value="street">вулиця</street_type_uk>
+        </location>
+        <total_floors>9</total_floors>
+        <floor>7</floor>
+        <area_total>65</area_total>
+        <area_living>45</area_living>
+        <area_kitchen>7</area_kitchen>
+        <room_count>3</room_count>
+        <price type="per_object" currency="USD">17000</price>
+        <images>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/31bd96b78dfa650dae286952f4eeeb4d.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/b219d2b82223989928f4d50e24d2ae1c.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/a8e139258da8c7bf985dbf5f8493b0b5.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/623510ebe546c7029e66be0abd7cd0cb.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/4eb0c3aaf47a5298a57a6d09fc775ba5.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/ff5871e64570c69dc3a0c446c6f2a3ec.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/c0dc434ef2678aaf4280b8d4249abea5.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/db9afeb077a9c8e1c6cf1c6ab486cf5f.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/62f072e9e678596810d4b61218153646.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/50fcb681a4d3117a29419836fb281611.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/d7486a9bf55479d5094d48d65e9a3417.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/7d487500d7339e117b81788b0084bd86.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/422e6bc4fadf587d7cc58afd7f83c60d.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/1272f4a4a796c02717183c2b65ffa7d9.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/940672ba684ca72ac8a7c4f5ca169afa.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/a38d9971dc61bc058fd78f82d7c8ecc2.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/2285eec63ae1fdb2f3f397c0dcaaa4ea.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/e579c8d5ddba4b55080dd89facb5e745.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/571d755c7fbb1596030beff4ba789ddc.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/0976b21c267036c02ba884439eb950ce.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/daf31223949dea4bd775dbe054445374.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/b6014348d2f265d9181148ca71e44929.jpg</image_url>
+        </images>
+        <properties>
+            <property attribute="property_2" label="Газ">Есть</property>
+            <property attribute="property_18" label="Ремонт">без ремонта</property>
+            <property attribute="property_52" label="Отопление">централизованное</property>
+        </properties>
+        <user>
+            <email>proekt6@i.ua</email>
+            <name>Андрей</name>
+            <phones>
+                <phone>380971732450</phone>
+            </phones>
+        </user>
+        <tags>
+            <tag>129 квартал</tag>
+        </tags>
+        <created_at>2026-09-16T09:54:34+03:00</created_at>
+        <updated_at>2026-09-16T10:25:49+03:00</updated_at>
     </item>
     <item internal-id="135">
         <status>active</status>
@@ -3416,6 +3541,96 @@ ID 140</description>
         </tags>
         <created_at>2026-09-19T20:06:46+03:00</created_at>
         <updated_at>2026-09-20T21:03:56+03:00</updated_at>
+    </item>
+    <item internal-id="141">
+        <status>active</status>
+        <is_new_building>0</is_new_building>
+        <article>138</article>
+        <title>Продаж / Квартира / 5-й Зарічний, Покровський, Кривий Ріг</title>
+        <description>Продаж 2-кімнатної квартири, 5-й Зарічний, Кривий Ріг&#13;
+Пропонується до продажу 2-кімнатна квартира на 5-му Зарічному, на початку Бродвею, у зручному районі поруч із ТРЦ «Терра».&#13;
+&#13;
+Квартира тепла, затишна та не кутова. Розташована на 7-му поверсі 9-поверхового будинку. &#13;
+З квартири відкривається гарний вид, вікна на Бродвей.&#13;
+&#13;
+Про квартиру:&#13;
+&#13;
+замінені всі вікна на металопластикові, крім балконного блоку;&#13;
+&#13;
+санвузол оновлений;&#13;
+&#13;
+квартира під ремонт - чудова можливість облаштувати житло на свій смак;&#13;
+&#13;
+квартира в звичайному житловому стані, потребує оновлення;&#13;
+&#13;
+спокійні та привітні сусіди.&#13;
+&#13;
+Поруч є все необхідне для комфортного життя: школа, дитячий садочок, ТРЦ «Терра», аптека, банкомат, ринок, паркова зона, дитячий майданчик, магазини, кав'ярні та торговий будинок.&#13;
+&#13;
+Зручне розташування, розвинена інфраструктура та можливість зробити ремонт під себе.&#13;
+&#13;
+Зацікавила квартира? Телефонуйте - домовимося про перегляд!&#13;
+ID 138</description>
+        <category value="1">Жилая недвижимость</category>
+        <realty_type value="1">Квартира</realty_type>
+        <deal value="1">Продажа</deal>
+        <location>
+            <country value="1">Україна</country>
+            <region value="1658">Днепропетровская область</region>
+            <county value="1753">Криворожский горсовет</county>
+            <city value="1757">Кривой Рог</city>
+            <borough value="1757">Кривой Рог</borough>
+            <district value="7886">Покровский</district>
+            <street value="14267">5-й Заречный</street>
+            <street_type value="street">улица</street_type>
+            <map_lat>47.998975</map_lat>
+            <map_lng>33.4828607</map_lng>
+            <landmark>5 заречный</landmark>
+            <region_uk value="1658">Дніпропетровська область</region_uk>
+            <county_uk value="1753" visible="1">Криворізька міськрада</county_uk>
+            <city_uk value="1757">Кривий Ріг</city_uk>
+            <borough_uk value="Кривой Рог">Кривий Ріг</borough_uk>
+            <district_uk value="7886">Покровський</district_uk>
+            <street_uk value="14267">5-й Зарічний</street_uk>
+            <street_type_uk value="street">вулиця</street_type_uk>
+        </location>
+        <total_floors>9</total_floors>
+        <floor>7</floor>
+        <area_total>45</area_total>
+        <area_living>27</area_living>
+        <area_kitchen>7</area_kitchen>
+        <room_count>2</room_count>
+        <price type="per_object" currency="USD">15500</price>
+        <images>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/ebeca7dcb6ce9098069f7d555b009347.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/e486f1ec4b262bf937ecb841279caeef.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/cb9e3c1b995b7f2ae6aad336bb0707a6.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/78e46d398d2fa2c0dc210609fd488ab4.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/99763df8acdd7fd4028c4ccb99403ab0.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/e7b15b6b484fb011e6b75e6deeb62502.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/fb0e29cddc1857c063c2988e1d854b2c.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/6cad8c2e9ef73e674d622c64a2564cff.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/86c728f76bc12da349a6e553186da4cd.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/ff948ce44079142d76f4bab07396b2d2.jpg</image_url>
+        </images>
+        <properties>
+            <property attribute="property_2" label="Газ">Есть</property>
+            <property attribute="property_18" label="Ремонт">частичный ремонт</property>
+            <property attribute="property_51" label="дополнительно">теневая база</property>
+            <property attribute="property_52" label="Отопление">централизованное</property>
+        </properties>
+        <user>
+            <email>proekt6@i.ua</email>
+            <name>Андрей</name>
+            <phones>
+                <phone>380971732450</phone>
+            </phones>
+        </user>
+        <tags>
+            <tag>5 заречный</tag>
+        </tags>
+        <created_at>2026-09-19T13:43:09+03:00</created_at>
+        <updated_at>2026-09-20T21:47:21+03:00</updated_at>
     </item>
     <item internal-id="142">
         <status>active</status>
@@ -4233,79 +4448,6 @@ ID 151</description>
         <created_at>2026-10-02T19:07:35+03:00</created_at>
         <updated_at>2026-10-04T12:08:42+03:00</updated_at>
     </item>
-    <item internal-id="147">
-        <status>active</status>
-        <is_new_building>0</is_new_building>
-        <article>144</article>
-        <title>Продаж / Квартира / Маршала Василевського, Покровський, Кривий Ріг</title>
-        <description>Кривий Ріг, Бульвар Миколи Вороного (Бульвар Маршала Василевського) - продається гарна 2-кімнатна квартира!&#13;
-&#13;
-Пропонується затишна 2-кімнатна квартира на комфортному 5-му поверсі 9-поверхового будинку.&#13;
-&#13;
-Площа: 50 м² / 28 м² / 8 м². &quot;Чешка&quot;&#13;
-&#13;
-Квартира під ремонт, не кутова. Усі вікна - дерев'янні. Є бойлер, на будинку теплолічильник.&#13;
-&#13;
-Зацікавила пропозиція? Телефонуйте - домовимося про перегляд!&#13;
-ID 144</description>
-        <category value="1">Жилая недвижимость</category>
-        <realty_type value="1">Квартира</realty_type>
-        <deal value="1">Продажа</deal>
-        <location>
-            <country value="1">Україна</country>
-            <region value="1658">Днепропетровская область</region>
-            <county value="1753">Криворожский горсовет</county>
-            <city value="1757">Кривой Рог</city>
-            <borough value="1757">Кривой Рог</borough>
-            <district value="7886">Покровский</district>
-            <street value="7638">Маршала Василевского</street>
-            <street_type value="boulevard">бульвар</street_type>
-            <map_lat>47.9652677</map_lat>
-            <map_lng>33.4495377</map_lng>
-            <landmark>бмв</landmark>
-            <region_uk value="1658">Дніпропетровська область</region_uk>
-            <county_uk value="1753" visible="1">Криворізька міськрада</county_uk>
-            <city_uk value="1757">Кривий Ріг</city_uk>
-            <borough_uk value="Кривой Рог">Кривий Ріг</borough_uk>
-            <district_uk value="7886">Покровський</district_uk>
-            <street_uk value="7638">Маршала Василевського</street_uk>
-            <street_type_uk value="boulevard">бульвар</street_type_uk>
-        </location>
-        <total_floors>9</total_floors>
-        <floor>5</floor>
-        <area_total>50</area_total>
-        <area_living>28</area_living>
-        <area_kitchen>9</area_kitchen>
-        <room_count>2</room_count>
-        <price type="per_object" currency="USD">16000</price>
-        <images>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/09/d459066b957968cd8b90bca6beb3a398.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/09/a7f4b0d72b6265dadd591b958b913cff.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/09/b403e932ec581e28eab680a6c8f10985.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/09/7288b7d6f078f480ea729b9bd3fc71c1.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/09/b5a186d6ad71ab4528819daa1d08574a.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/09/bb197ee43128dfcbde9d83cf6009ba01.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/09/5e7f9f04fdfa6e79c3799d27da968c6b.jpg</image_url>
-        </images>
-        <properties>
-            <property attribute="property_2" label="Газ">Есть</property>
-            <property attribute="property_18" label="Ремонт">без ремонта</property>
-            <property attribute="property_51" label="дополнительно">теневая база</property>
-            <property attribute="property_52" label="Отопление">централизованное</property>
-        </properties>
-        <user>
-            <email>proekt6@i.ua</email>
-            <name>Андрей</name>
-            <phones>
-                <phone>380971732450</phone>
-            </phones>
-        </user>
-        <tags>
-            <tag>бмв</tag>
-        </tags>
-        <created_at>2026-09-23T11:20:34+03:00</created_at>
-        <updated_at>2026-10-03T10:44:02+03:00</updated_at>
-    </item>
     <item internal-id="155">
         <status>active</status>
         <is_new_building>0</is_new_building>
@@ -4404,106 +4546,6 @@ ID 152&#13;
         </tags>
         <created_at>2026-10-03T11:06:00+03:00</created_at>
         <updated_at>2026-10-03T11:25:52+03:00</updated_at>
-    </item>
-    <item internal-id="21">
-        <status>active</status>
-        <is_new_building>0</is_new_building>
-        <article>21</article>
-        <title>Продаж 1-к чешка з ремонтом 173 квартал поруч Ювілейна БМВ Сонячний</title>
-        <description>Кривий Ріг. Продається гарна 1-к квартира з ремонтом в районі 173 квартала.&#13;
-&#13;
-Поверх: 1/9, (чешка) квартира тепла та не кутова&#13;
-Планування покращене, функціональне: кімната окремо, великий коридор, затишна кухня&#13;
-Площа 35/17/8м2&#13;
-&#13;
-Стан: якісний ремонт; вікна та труби м/п, нова сантехніка, ванна у кахлі, залізні вхідні двері, підлога – лінолеум та плитка. Високий цоколь. Квартира без балкона.&#13;
-&#13;
-Квартира з меблями (нова кухня та шкаф-купе). &#13;
-&#13;
-Лічильники на воду, газ, світло. Бойлер.&#13;
-Теплолічильник на будинку&#13;
-Поруч: Все є для комфортного життя&#13;
-Гарна транспортна розв'язка, поруч зупинка та ТЦ Молодіжний.&#13;
-&#13;
-Зацікавились? Телефонуйте!&#13;
-&#13;
-Запрошую до співпраці власників нерухомості! Продаю швидко та вигідно.&#13;
-ID 21&#13;
-Є відеоогляд https://youtu.be/Uv4OAnFFwIc</description>
-        <category value="1">Жилая недвижимость</category>
-        <realty_type value="1">Квартира</realty_type>
-        <deal value="1">Продажа</deal>
-        <location>
-            <country value="1">Україна</country>
-            <region value="1658">Днепропетровская область</region>
-            <county value="1753">Криворожский горсовет</county>
-            <city value="1757">Кривой Рог</city>
-            <borough value="1757">Кривой Рог</borough>
-            <district value="7886">Покровский</district>
-            <street value="7505">Коротченко</street>
-            <street_type value="street">улица</street_type>
-            <map_lat>47.972319</map_lat>
-            <map_lng>33.442114</map_lng>
-            <apartment>109</apartment>
-            <landmark>173 квартал</landmark>
-            <region_uk value="1658">Дніпропетровська область</region_uk>
-            <county_uk value="1753" visible="1">Криворізька міськрада</county_uk>
-            <city_uk value="1757">Кривий Ріг</city_uk>
-            <borough_uk value="Кривой Рог">Кривий Ріг</borough_uk>
-            <district_uk value="7886">Покровський</district_uk>
-            <street_uk value="7505">Коротченка</street_uk>
-            <street_type_uk value="street">вулиця</street_type_uk>
-        </location>
-        <total_floors>9</total_floors>
-        <floor>1</floor>
-        <area_total>35</area_total>
-        <area_living>17</area_living>
-        <area_kitchen>8</area_kitchen>
-        <room_count>1</room_count>
-        <price type="per_object" currency="USD">16000</price>
-        <images>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/690f84083e19b1144cdd291ac86dd362.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/3affc239a01e936759a93f48642917df.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/d2e42a167442267162b7119bf23146b3.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/b04c230e04c2e8f282cde82290147455.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/9dba8bd54328cee4bbd95965b26dea03.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/940445a6ab5bafa2ba40e8be2324db78.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/f25cac17432816098befcb7bca235552.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/cc5946cdca5a3d4caa8f6f334f34f909.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/1db10c32dd9d06dccddc7023d3802333.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/1034034d180640cf9937ab070e32da02.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/585ba0fe5407f1d80f0b1ec9590c0dd4.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/a2de0f20c01fe3850db0a4a26ad7c638.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/30aae94481692ede9f60d9e36c27acf7.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/bb0eafba92ae2d928ad5b1b11239aeb1.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/6793d071ac075f7a5be21e1f08fcb57c.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/5cc1f972453b787baef16620b512526b.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/f0c30ac18c6cbb9341ba401d94610e2a.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/7f8f971e1423627816520ca9a23bc010.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/9e1129ecfed4a100a60b06b85e5106f2.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/26d59384818810de12575ac441984086.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/0b54f9b4189393a3d64fa341de28c7dd.jpg</image_url>
-        </images>
-        <properties>
-            <property attribute="property_2" label="Газ">Есть</property>
-            <property attribute="property_18" label="Ремонт">косметический ремонт</property>
-            <property attribute="property_44" label="тип дополнительный">в рекламе</property>
-            <property attribute="property_52" label="Отопление">централизованное</property>
-            <property attribute="property_59" label="ексклюзив">Да</property>
-        </properties>
-        <user>
-            <email>proekt6@i.ua</email>
-            <name>Андрей</name>
-            <phones>
-                <phone>380971732450</phone>
-            </phones>
-        </user>
-        <tags>
-            <tag>эксклюзив</tag>
-            <tag>173 квартал</tag>
-        </tags>
-        <created_at>2026-04-19T10:11:29+03:00</created_at>
-        <updated_at>2026-10-03T16:39:56+03:00</updated_at>
     </item>
     <item internal-id="156">
         <status>active</status>
@@ -4695,89 +4737,6 @@ ID 154&#13;
         <created_at>2026-10-15T19:22:17+03:00</created_at>
         <updated_at>2026-11-27T09:35:50+02:00</updated_at>
     </item>
-    <item internal-id="144">
-        <status>active</status>
-        <is_new_building>0</is_new_building>
-        <article>141</article>
-        <title>Продаж / Квартира / вул. 5-й Зарічний, Покровський, Кривий Ріг</title>
-        <description>Кривий Ріг, мікрорайон 5 Зарічний, район Бродвею - продається гарна 2-кімнатна квартира!&#13;
-&#13;
-Пропонується затишна 2-кімнатна квартира на комфортному 4-му поверсі 9-поверхового будинку.&#13;
-&#13;
-Площа: 47 м² / 31 м² / 7 м².&#13;
-&#13;
-Квартира в житловому стані, не кутова. Усі вікна - металопластикові. Встановлені лічильники, є бойлер, на будинку теплолічильник. &#13;
-&#13;
-Квартира дуже світла, тепла та комфортна для проживання.&#13;
-&#13;
-Будинок розташований у зручному місці, поряд &quot;Терра&quot;, &quot;Дивоцвіт&quot;, та безліч магазинів. &#13;
-Поруч гарна транспортна розв'язка, в кроковій доступності станція швидкісного трамвая.&#13;
-&#13;
-Боргів немає.&#13;
-Документи готові до продажу. &#13;
-&#13;
-Зацікавила пропозиція? Телефонуйте - домовимося про перегляд!&#13;
-ID 141&#13;
-Є відеоогляд https://youtube.com/shorts/V97_byJ8sEE</description>
-        <category value="1">Жилая недвижимость</category>
-        <realty_type value="1">Квартира</realty_type>
-        <deal value="1">Продажа</deal>
-        <location>
-            <country value="1">Україна</country>
-            <region value="1658">Днепропетровская область</region>
-            <county value="1753">Криворожский горсовет</county>
-            <city value="1757">Кривой Рог</city>
-            <borough value="1757">Кривой Рог</borough>
-            <district value="7886">Покровский</district>
-            <street value="14267">5-й Заречный</street>
-            <street_type value="street">улица</street_type>
-            <map_lat>47.9994334</map_lat>
-            <map_lng>33.4753221</map_lng>
-            <landmark>5 заречный</landmark>
-            <region_uk value="1658">Дніпропетровська область</region_uk>
-            <county_uk value="1753" visible="1">Криворізька міськрада</county_uk>
-            <city_uk value="1757">Кривий Ріг</city_uk>
-            <borough_uk value="Кривой Рог">Кривий Ріг</borough_uk>
-            <district_uk value="7886">Покровський</district_uk>
-            <street_uk value="14267">5-й Зарічний</street_uk>
-            <street_type_uk value="street">вулиця</street_type_uk>
-        </location>
-        <total_floors>9</total_floors>
-        <floor>4</floor>
-        <area_total>47</area_total>
-        <area_living>30</area_living>
-        <area_kitchen>7</area_kitchen>
-        <room_count>2</room_count>
-        <price type="per_object" currency="USD">16000</price>
-        <images>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/94ad757abdd792185c4043de087d7c9e.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/1f72e057ef2635374590ede29f512ebe.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/9497c39a837d1ddad2c8229bb281695f.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/426d4263be193fa0663f9cec825a7499.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/cab85b91f35aa620d5341c28cb111792.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/d4bfba0a6552f49c1612092a6ea22898.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/75b7a9a3453d6c68eae83b5597049bb1.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/c4ab9aab827dce8c18ef737e29dcbe8d.jpg</image_url>
-        </images>
-        <properties>
-            <property attribute="property_2" label="Газ">Есть</property>
-            <property attribute="property_18" label="Ремонт">частичный ремонт</property>
-            <property attribute="property_52" label="Отопление">централизованное</property>
-            <property attribute="property_59" label="ексклюзив">Да</property>
-        </properties>
-        <user>
-            <email>proekt6@i.ua</email>
-            <name>Андрей</name>
-            <phones>
-                <phone>380971732450</phone>
-            </phones>
-        </user>
-        <tags>
-            <tag>5 заречный</tag>
-        </tags>
-        <created_at>2026-09-20T12:52:11+03:00</created_at>
-        <updated_at>2026-11-05T14:44:07+02:00</updated_at>
-    </item>
     <item internal-id="158">
         <status>active</status>
         <is_new_building>0</is_new_building>
@@ -4892,27 +4851,325 @@ ID 155&#13;
         <created_at>2026-10-31T19:02:24+02:00</created_at>
         <updated_at>2026-11-24T18:39:11+02:00</updated_at>
     </item>
-    <item internal-id="23">
+    <item internal-id="2">
         <status>active</status>
         <is_new_building>0</is_new_building>
-        <article>23</article>
-        <title>Продаж 2 кімнатна квартира на Ювілейній по вул Спасівська (Спасская)</title>
-        <description>Кривий Ріг. Пропозиція продажу просторої 2 кімнатної квартири на Ювілейній, по вулиці Спасівська, в Саксаганському районі, з чудовим видом на місто.&#13;
-Пропонуємо гарну 2-кімнатну квартиру на 7-му поверсі 9-ти поверхового будинку в географічному центрі міста.&#13;
-Площа: загальна 45 м, житлова 27 м, кухня 7 м.&#13;
-Не кутова, тепла, одностороння, кімнати роздільні, є велика лоджія.&#13;
-Квартира в житловому стані, м/п вікна та труби.&#13;
-Лічильники на світло, газ та тепловий облік на будинок&#13;
-В будинку гарно працюють нові ліфти. Опалення є!&#13;
-Приємний бонус - власна міжповерхова кладовка.&#13;
+        <article>2</article>
+        <title>Продається 1-к квартира з ремонтом на Східному 1 </title>
+        <description>Продається 1-к квартира з ремонтом на Східному 1 по вул. 21-ї бригади Національної гвардії (Сімонова) &#13;
 &#13;
-Зручна та престижна локація з розвинутою інфраструктурою: поряд Торговий будинок, Варус, АТБ, Нова пошта, школа, дитячі садки, супермаркети, зупинки.&#13;
-Розв'язка транспорту в усі напрямки міста.&#13;
+Поверх: 7/9, квартира тепла та не кутова &#13;
+Планування функціональне: кімната окремо ️, невеликий коридор , затишна кухня ️&#13;
 &#13;
-Ця квартира - чудова можливість для тих, хто шукає комфортне житло в гарному, крутому районі.&#13;
-Для отримання додаткової інформації або для запису на перегляд, будь ласка, телефонуйте.&#13;
-ID 23&#13;
-Є відеоогляд https://youtu.be/gLbTmal8fvE</description>
+Стан: Косметичний ремонт ️ вікна та труби м/п, натяжні стелі, нова сантехніка, ванна, , залізні вхідні двері , підлога – лінолеум.&#13;
+Квартира з меблями на кухні️ бойлер &#13;
+Лічильники на воду , світло &#13;
+Теплолічильник на будинку ️&#13;
+Поруч: Все для комфортного життя &#13;
+ID 2&#13;
+Є відеоогляд https://youtube.com/shorts/qXMONRB0g4c</description>
+        <category value="1">Жилая недвижимость</category>
+        <realty_type value="1">Квартира</realty_type>
+        <deal value="1">Продажа</deal>
+        <location>
+            <country value="1">Україна</country>
+            <region value="1658">Днепропетровская область</region>
+            <county value="1753">Криворожский горсовет</county>
+            <city value="1757">Кривой Рог</city>
+            <borough value="1757">Кривой Рог</borough>
+            <district value="7883">Долгинцевский</district>
+            <street value="">Симонова</street>
+            <street_type value="street">улица</street_type>
+            <map_lat>47.9396281</map_lat>
+            <map_lng>33.4453062</map_lng>
+            <apartment>91</apartment>
+            <landmark>Восточный 1</landmark>
+            <region_uk value="1658">Дніпропетровська область</region_uk>
+            <county_uk value="1753" visible="1">Криворізька міськрада</county_uk>
+            <city_uk value="1757">Кривий Ріг</city_uk>
+            <borough_uk value="Кривой Рог">Кривий Ріг</borough_uk>
+            <district_uk value="7883">Довгинцівський</district_uk>
+        </location>
+        <total_floors>9</total_floors>
+        <floor>7</floor>
+        <area_total>32</area_total>
+        <area_living>17</area_living>
+        <area_kitchen>7</area_kitchen>
+        <room_count>1</room_count>
+        <price type="per_object" currency="USD">10500</price>
+        <images>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/8e4699b589abeeaa923c14c4ff0c052f.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/4c0b3ca6915480dd40bddc5460ba4890.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/4576f733f91ea2edc7e4ffc4f94f3843.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/c98a20ee2a674cbf65acba8dec03b3b5.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/e18508068e7151ba5f42f9756b23a2fd.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/25d183a26ff6f7d52356faa92014286a.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/83f9d05bf58827325ac666145d978129.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/58f90c8f628a80d38fbd00c69975ac7a.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/4279b0e5c4038ce2dd1838fd0a4a6a0c.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/73268cb8f56419ed6c79cdc48732d1f7.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/00171abb90ad957417a485184914781b.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/36b03e714f8da90796ac8df3102cef55.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/2ae3d5e087cebfd9b3c0496549598eb5.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/076cce8664150c26386f0a08d2fa0c51.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/5b5b54d4cad7da0307de50b54777099b.jpg</image_url>
+        </images>
+        <properties>
+            <property attribute="property_2" label="Газ">Есть</property>
+            <property attribute="property_18" label="Ремонт">косметический ремонт</property>
+            <property attribute="property_44" label="тип дополнительный">в рекламе</property>
+            <property attribute="property_52" label="Отопление">централизованное</property>
+            <property attribute="property_59" label="ексклюзив">Да</property>
+        </properties>
+        <user>
+            <email>proekt6@i.ua</email>
+            <name>Андрей</name>
+            <phones>
+                <phone>380971732450</phone>
+            </phones>
+        </user>
+        <tags>
+            <tag>эксклюзив</tag>
+            <tag>восточный 1</tag>
+        </tags>
+        <created_at>2026-04-08T11:43:37+03:00</created_at>
+        <updated_at>2026-09-15T09:55:38+03:00</updated_at>
+    </item>
+    <item internal-id="21">
+        <status>active</status>
+        <is_new_building>0</is_new_building>
+        <article>21</article>
+        <title>Продаж 1-к чешка з ремонтом 173 квартал поруч Ювілейна БМВ Сонячний</title>
+        <description>Кривий Ріг. Продається гарна 1-к квартира з ремонтом в районі 173 квартала.&#13;
+&#13;
+Поверх: 1/9, (чешка) квартира тепла та не кутова&#13;
+Планування покращене, функціональне: кімната окремо, великий коридор, затишна кухня&#13;
+Площа 35/17/8м2&#13;
+&#13;
+Стан: якісний ремонт; вікна та труби м/п, нова сантехніка, ванна у кахлі, залізні вхідні двері, підлога – лінолеум та плитка. Високий цоколь. Квартира без балкона.&#13;
+&#13;
+Квартира з меблями (нова кухня та шкаф-купе). &#13;
+&#13;
+Лічильники на воду, газ, світло. Бойлер.&#13;
+Теплолічильник на будинку&#13;
+Поруч: Все є для комфортного життя&#13;
+Гарна транспортна розв'язка, поруч зупинка та ТЦ Молодіжний.&#13;
+&#13;
+Зацікавились? Телефонуйте!&#13;
+&#13;
+Запрошую до співпраці власників нерухомості! Продаю швидко та вигідно.&#13;
+ID 21&#13;
+Є відеоогляд https://youtu.be/Uv4OAnFFwIc</description>
+        <category value="1">Жилая недвижимость</category>
+        <realty_type value="1">Квартира</realty_type>
+        <deal value="1">Продажа</deal>
+        <location>
+            <country value="1">Україна</country>
+            <region value="1658">Днепропетровская область</region>
+            <county value="1753">Криворожский горсовет</county>
+            <city value="1757">Кривой Рог</city>
+            <borough value="1757">Кривой Рог</borough>
+            <district value="7886">Покровский</district>
+            <street value="7505">Коротченко</street>
+            <street_type value="street">улица</street_type>
+            <map_lat>47.972319</map_lat>
+            <map_lng>33.442114</map_lng>
+            <apartment>109</apartment>
+            <landmark>173 квартал</landmark>
+            <region_uk value="1658">Дніпропетровська область</region_uk>
+            <county_uk value="1753" visible="1">Криворізька міськрада</county_uk>
+            <city_uk value="1757">Кривий Ріг</city_uk>
+            <borough_uk value="Кривой Рог">Кривий Ріг</borough_uk>
+            <district_uk value="7886">Покровський</district_uk>
+            <street_uk value="7505">Коротченка</street_uk>
+            <street_type_uk value="street">вулиця</street_type_uk>
+        </location>
+        <total_floors>9</total_floors>
+        <floor>1</floor>
+        <area_total>35</area_total>
+        <area_living>17</area_living>
+        <area_kitchen>8</area_kitchen>
+        <room_count>1</room_count>
+        <price type="per_object" currency="USD">16000</price>
+        <images>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/690f84083e19b1144cdd291ac86dd362.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/3affc239a01e936759a93f48642917df.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/d2e42a167442267162b7119bf23146b3.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/b04c230e04c2e8f282cde82290147455.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/9dba8bd54328cee4bbd95965b26dea03.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/940445a6ab5bafa2ba40e8be2324db78.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/f25cac17432816098befcb7bca235552.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/cc5946cdca5a3d4caa8f6f334f34f909.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/1db10c32dd9d06dccddc7023d3802333.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/1034034d180640cf9937ab070e32da02.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/585ba0fe5407f1d80f0b1ec9590c0dd4.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/a2de0f20c01fe3850db0a4a26ad7c638.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/30aae94481692ede9f60d9e36c27acf7.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/bb0eafba92ae2d928ad5b1b11239aeb1.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/6793d071ac075f7a5be21e1f08fcb57c.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/5cc1f972453b787baef16620b512526b.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/f0c30ac18c6cbb9341ba401d94610e2a.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/7f8f971e1423627816520ca9a23bc010.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/9e1129ecfed4a100a60b06b85e5106f2.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/26d59384818810de12575ac441984086.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/0b54f9b4189393a3d64fa341de28c7dd.jpg</image_url>
+        </images>
+        <properties>
+            <property attribute="property_2" label="Газ">Есть</property>
+            <property attribute="property_18" label="Ремонт">косметический ремонт</property>
+            <property attribute="property_44" label="тип дополнительный">в рекламе</property>
+            <property attribute="property_52" label="Отопление">централизованное</property>
+            <property attribute="property_59" label="ексклюзив">Да</property>
+        </properties>
+        <user>
+            <email>proekt6@i.ua</email>
+            <name>Андрей</name>
+            <phones>
+                <phone>380971732450</phone>
+            </phones>
+        </user>
+        <tags>
+            <tag>эксклюзив</tag>
+            <tag>173 квартал</tag>
+        </tags>
+        <created_at>2026-04-19T10:11:29+03:00</created_at>
+        <updated_at>2026-10-03T16:39:56+03:00</updated_at>
+    </item>
+    <item internal-id="29">
+        <status>active</status>
+        <is_new_building>0</is_new_building>
+        <article>29</article>
+        <title>Продаж 3-к квартира ремонт меблі техніка Космонавтів поруч Вечірній Авраменка Володимира Великого Східний Павла Глазового</title>
+        <description>Кривий Ріг. Продається видова 3 кімнатна квартира з ремонтом меблями та технікою &#13;
+&#13;
+Стан: Якісний євроремонт; нова проводка, вікна та труби м/п, натяжні стелі, нова сантехніка, ванна у кахлі, залізні вхідні двері, підлога ламінат та плитка, балкон засклений та обшитий м/п.&#13;
+&#13;
+Квартира з новими меблями та технікою. Бойлер. Утеплена ззовні.&#13;
+&#13;
+Лічильники на воду, газ, світло.&#13;
+Теплолічильник на будинку.&#13;
+Поруч: Є все для комфортного життя.&#13;
+Супермаркети та безліч магазинів.&#13;
+Гарна транспортна розв'язка, поблизу зупинки та станція метро.&#13;
+&#13;
+Боргів та проблем немає.&#13;
+&#13;
+Зацікавились? Телефонуйте!&#13;
+&#13;
+Запрошую до співпраці власників нерухомості! Продаю швидко та вигідно.&#13;
+&#13;
+ID 29&#13;
+Є відеоогляд https://youtu.be/DFdy8-ZmM-c</description>
+        <category value="1">Жилая недвижимость</category>
+        <realty_type value="1">Квартира</realty_type>
+        <deal value="1">Продажа</deal>
+        <location>
+            <country value="1">Україна</country>
+            <region value="1658">Днепропетровская область</region>
+            <county value="1753">Криворожский горсовет</county>
+            <city value="1757">Кривой Рог</city>
+            <borough value="1757">Кривой Рог</borough>
+            <district value="7887">Саксаганский</district>
+            <street value="7501">Космонавтов</street>
+            <street_type value="street">улица</street_type>
+            <map_lat>47.9406492</map_lat>
+            <map_lng>33.425417</map_lng>
+            <apartment>33</apartment>
+            <landmark></landmark>
+            <region_uk value="1658">Дніпропетровська область</region_uk>
+            <county_uk value="1753" visible="1">Криворізька міськрада</county_uk>
+            <city_uk value="1757">Кривий Ріг</city_uk>
+            <borough_uk value="Кривой Рог">Кривий Ріг</borough_uk>
+            <district_uk value="7887">Саксаганський</district_uk>
+            <street_uk value="7501">Космонавтів</street_uk>
+            <street_type_uk value="street">вулиця</street_type_uk>
+        </location>
+        <total_floors>9</total_floors>
+        <floor>9</floor>
+        <area_total>59</area_total>
+        <area_living>37</area_living>
+        <area_kitchen>9</area_kitchen>
+        <room_count>3</room_count>
+        <price type="per_object" currency="USD">50000</price>
+        <images>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/8399fd06ede05cf66ae1fca7380066d1.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/68852c45a348c0460ab81ee1e494c8dd.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/b956108c454e1597bb194ed42111fe66.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/ca27c19194f116b0a2f78af910175456.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/b125b9ac4f41eadc07d8ea2c24c7187c.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/bf3a038da42123cf067282dcfd60fde3.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/3f0b27045e0573516d2f218c60e96585.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/cd8ca6af1377656e62a4357a307940ec.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/d6f22788ad9beaf7757824b6eb950a32.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/2818bc60fd71ac20a2e85e0fa2f292d9.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/1e5781dcbc8f42bfd2ae2059b2c42f6e.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/15fb77cdc77b82c008df77943025a531.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/aa60eedb9fba04ceac933bb7c55c4f8e.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/641d74fc5b38f74172659d12dc3ac0d7.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/354b1dd2e1a9a1361207ab869357d313.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/4fbc2f98f440b148dacfc3a69e5604f9.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/64f3d1dfb8f7983b5a81810e1734c14d.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/eba8829a462d9ad73f025f53a0ebcc60.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/d5fe7e79d62fa37957b92e2112a6597b.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/f3d0fe6f6e10dfbdbb4b58cbb13418ee.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/e4d53c5e5f761668e6103c9f3b945460.jpg</image_url>
+        </images>
+        <properties>
+            <property attribute="property_2" label="Газ">Есть</property>
+            <property attribute="property_18" label="Ремонт">евроремонт</property>
+            <property attribute="property_44" label="тип дополнительный">в рекламе</property>
+            <property attribute="property_52" label="Отопление">централизованное</property>
+            <property attribute="property_59" label="ексклюзив">Да</property>
+        </properties>
+        <user>
+            <email>proekt6@i.ua</email>
+            <name>Андрей</name>
+            <phones>
+                <phone>380971732450</phone>
+            </phones>
+        </user>
+        <tags>
+            <tag>эксклюзив</tag>
+            <tag>космонавтов</tag>
+        </tags>
+        <created_at>2026-04-23T18:52:34+03:00</created_at>
+        <updated_at>2026-09-15T21:33:37+03:00</updated_at>
+    </item>
+    <item internal-id="53">
+        <status>active</status>
+        <is_new_building>0</is_new_building>
+        <article>52</article>
+        <title>Продам 2-к квартира чешка на вул Спасівська район Ювілейна</title>
+        <description>Кривий Ріг. Продаж гарної 2-к квартири по вул. Спасівська (Спасская) в районі Ювілейної та Юності.&#13;
+Теплий та міцний будинок (чешка) з повноцінним техповерхом.&#13;
+&#13;
+Квартира розташована на 5/5 поверсі, не кутова, з вікнами на одну сторону.&#13;
+Кімнати окремі, великий коридор та кухня, є балкон. Зроблено кап. ремонт на даху.&#13;
+&#13;
+Стан: житловий, вікна дерево, труби металопластикові.&#13;
+Балкон засклений.&#13;
+Подвійні вхідні двері, залізні та дерев'янні, нові міжкімнатні двері.&#13;
+Сантехніка працює, є ванна.&#13;
+В наявності техніка: бойлер, пральна машинка та холодильник.&#13;
+Газова плита з духовкою.&#13;
+Лічильники на воду, газ, світло (день-ніч).&#13;
+Теплолічильник на будинку.&#13;
+&#13;
+Затишна та світла квартира, чисте та охайне парадне,&#13;
+Адекватні, приємні сусіди, беспечний двір.&#13;
+Будинок ОСББ.&#13;
+Без проблем та боргів, готова до продажу.&#13;
+&#13;
+Дуже зручне місце, поряд школа, новий АТБ безліч корисних невеликих магазинів. Поруч зупинки транспорту.&#13;
+Комфортна та престижна локація.&#13;
+Пропозиція від рієлтора.&#13;
+&#13;
+Зацікавились? Телефонуйте!&#13;
+&#13;
+Запрошую до співпраці власників  нерухомості.&#13;
+Продаю швидко та вигідно. &#13;
+ID 52&#13;
+Є відеоогляд квартири https://youtu.be/wJWpDf5fd3M</description>
         <category value="1">Жилая недвижимость</category>
         <realty_type value="1">Квартира</realty_type>
         <deal value="1">Продажа</deal>
@@ -4925,9 +5182,8 @@ ID 23&#13;
             <district value="7887">Саксаганский</district>
             <street value="7659">Спасская</street>
             <street_type value="street">улица</street_type>
-            <map_lat>47.9606554</map_lat>
-            <map_lng>33.4387677</map_lng>
-            <apartment>66</apartment>
+            <map_lat>47.9612941</map_lat>
+            <map_lng>33.4290041</map_lng>
             <landmark>юбилейная</landmark>
             <region_uk value="1658">Дніпропетровська область</region_uk>
             <county_uk value="1753" visible="1">Криворізька міськрада</county_uk>
@@ -4937,34 +5193,27 @@ ID 23&#13;
             <street_uk value="7659">Спаська</street_uk>
             <street_type_uk value="street">вулиця</street_type_uk>
         </location>
-        <total_floors>9</total_floors>
-        <floor>7</floor>
-        <area_total>45</area_total>
-        <area_living>27</area_living>
+        <total_floors>5</total_floors>
+        <floor>5</floor>
+        <area_total>49</area_total>
+        <area_living>30</area_living>
         <area_kitchen>7</area_kitchen>
         <room_count>2</room_count>
-        <price type="per_object" currency="USD">17000</price>
+        <price type="per_object" currency="USD">13000</price>
         <images>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/78241c964ae65780daaf2d28b4cde573.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/90059809a04234b46938c8771b10eabd.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/d453fd87e58a2f7fa112243b6cf7f11b.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/0e60d6740b59967a948f1ce1c850f275.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/b8f3b1d38c48291096b860ed5a38d897.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/80577e188bd95b2cd25a3481b4f5f64a.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/251598f5d07d39e1f7bd59190922ba28.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/c272f728bd589f5f2d8562485f9ff22e.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/13bc49f7e4de79722bf28bdb305f7248.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/fb72e41b8a166598061565e95d24a25d.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/3f3d85b39fde8f2793ca8edc38233a33.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/17b49d90ffbebb2616cc731d3af159f8.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/5ce0695c30e63c053f8c8b7b69b0f7af.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/12908fd41bae0737a4689042736bb2ad.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/fb5aa5ba5f2ae829490d79e041c76728.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/7640ecd9b13bb11ee8a68b30fdcdb569.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/a74ffc8e0c850113d5807c289f968e67.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/27cd990c947b66ad9974bd47b5cc0fd0.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/d3d381b44d791bd012c0351a63a187dd.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/ddcae88adf08d003aa8cf3e1bff46b75.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/f20ea914b976a77dca43da9b99590a28.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/94edc696d547f01cbcfdb2709c057447.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/20870ab7abb2d53e4c6b5cda27aa2d8a.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/2337031572402cc0c2044a6198e55696.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/3e67abd3f78c2d0b89f62bb1f86cbf52.jpg</image_url>
         </images>
         <properties>
             <property attribute="property_2" label="Газ">Есть</property>
-            <property attribute="property_18" label="Ремонт">косметический ремонт</property>
+            <property attribute="property_18" label="Ремонт">без ремонта</property>
             <property attribute="property_44" label="тип дополнительный">в рекламе</property>
             <property attribute="property_52" label="Отопление">централизованное</property>
             <property attribute="property_59" label="ексклюзив">Да</property>
@@ -4978,33 +5227,41 @@ ID 23&#13;
         </user>
         <tags>
             <tag>юбилейная</tag>
-            <tag>эксклюзив</tag>
         </tags>
-        <created_at>2026-04-19T12:00:12+03:00</created_at>
-        <updated_at>2026-09-15T18:17:07+03:00</updated_at>
+        <created_at>2026-06-24T13:16:54+03:00</created_at>
+        <updated_at>2026-09-10T13:29:33+03:00</updated_at>
     </item>
-    <item internal-id="30">
+    <item internal-id="85">
         <status>active</status>
         <is_new_building>0</is_new_building>
-        <article>30</article>
-        <title>Продаж 2-к квартири на Степана Тільги Соцмісто Восход Стрельнікова Революционная</title>
-        <description>Продам затишну 2 кімнатну квартиру в районі Соцміста (Восход).&#13;
+        <article>82</article>
+        <title>Продам 1-к квартиру ремонт на Східному 1 по вул Симонова</title>
+        <description>Кривий Ріг. Продається 1-к квартира з ремонтом на Східному 1 по вул. 21-ї бригади Національної гвардії (Сімонова)&#13;
 &#13;
-Гарний стан, функціональне планування. Квартира тепла, не кутова, кімнати роздільні. &#13;
-Площа: 45/27/6 м.&#13;
+Поверх: 4/9, квартира тепла та не кутова&#13;
 &#13;
-Зроблено ремонт: вікна та труби м/п, нова сантехніка, ванна та туалет в кахлі, поміняні двері, залізні вхідні двері, підлога лінолеум та плитка, балкон обшитий засклений м/п.&#13;
-Газова колонка-автомат. Кондиціонер.&#13;
+Планування функціональне: кімната окремо, невеликий коридор, затишна кухня&#13;
 &#13;
-Залишаємо вбудовану кухню та всі меблі та техніку. У квартирі встановлені лічильники на воду, газ, світло. На будинку теплолічильник.&#13;
+Стан: Якісний ремонт; нова проводка, вікна та труби м/п, натяжні стелі, нова сантехніка, душова кабінка, санвузол у кахлі (не дороблено, матеріал для завершення є), залізні вхідні двері, підлога – ламінат та плитка, балкон засклений та обшитий м/п&#13;
 &#13;
-Боргів та проблем немає. Центр міста, поруч є ВСЕ для комфортного життя.&#13;
+Квартира з вбудованими меблями на кухні&#13;
 &#13;
-Зацікавились? Телефонуйте.&#13;
-Запрошую до співпраці власників нерухомості!&#13;
-Продаю швидко та вигідно.&#13;
-ID 30&#13;
-Є відеоогляд квартири https://youtu.be/pm7gLH27E9c</description>
+Кондиціонер та бойлер&#13;
+&#13;
+Лічильники на воду, світло&#13;
+&#13;
+Теплолічильник на будинку&#13;
+&#13;
+Поруч: Все для комфортного життя&#13;
+&#13;
+Прописаних та проблем немає.&#13;
+&#13;
+Пропозиція від рієлтора.&#13;
+&#13;
+Зацікавились? Телефонуйте! 0971732450&#13;
+&#13;
+ID 82&#13;
+Є відеоогляд https://youtu.be/TzmjcX2-c24</description>
         <category value="1">Жилая недвижимость</category>
         <realty_type value="1">Квартира</realty_type>
         <deal value="1">Продажа</deal>
@@ -5015,147 +5272,40 @@ ID 30&#13;
             <city value="1757">Кривой Рог</city>
             <borough value="1757">Кривой Рог</borough>
             <district value="7883">Долгинцевский</district>
-            <street value="7495">Революционная</street>
+            <street value="">Симонова</street>
             <street_type value="street">улица</street_type>
-            <map_lat>47.8978415</map_lat>
-            <map_lng>33.4099564</map_lng>
-            <landmark>соцгород</landmark>
+            <map_lat>47.9385408</map_lat>
+            <map_lng>33.445722</map_lng>
+            <landmark>Восточный 1</landmark>
             <region_uk value="1658">Дніпропетровська область</region_uk>
             <county_uk value="1753" visible="1">Криворізька міськрада</county_uk>
             <city_uk value="1757">Кривий Ріг</city_uk>
             <borough_uk value="Кривой Рог">Кривий Ріг</borough_uk>
             <district_uk value="7883">Довгинцівський</district_uk>
-            <street_uk value="7495">Революційна</street_uk>
-            <street_type_uk value="street">вулиця</street_type_uk>
-        </location>
-        <total_floors>5</total_floors>
-        <floor>5</floor>
-        <area_total>45</area_total>
-        <area_living>27</area_living>
-        <area_kitchen>6</area_kitchen>
-        <room_count>2</room_count>
-        <price type="per_object" currency="USD">20000</price>
-        <images>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/fc61ad69d0d6d6edd050f484e5c9f21b.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/04aa8139d56aa6ffdbe2b03e0626d813.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/ddda1783059b952cde845bc1b4c883cf.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/6e38b1b24d5a1f5776d956d060bc4d65.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/ec6e9436b23bddc5c3b40e33bcb21223.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/f0d2b49d6a0e588b519ab29b2e7a5613.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/5dc9d6e9922edf4c5e40213d209c330e.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/977ee02b01b7193cec45e3acfe727f89.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/d9d30779f036f59ede5ab924e016f300.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/046b0a4d3dfbad8f95accc8bf2c90d7f.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/06cd1573f438cb823fdea91608f045fb.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/03cd320f123de9261dcd822b3f995e8d.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/55171975d4f12ee142c591ce71b653f0.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/1f84a67d7cc56286d72b96c71c3d1dcf.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/c40b2a10812da35085605f078ea53ccf.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/45f6ef798b12f7742ba7d4bc61bd0817.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/d4c10c76fe527f7929fe5c65ae5f88b1.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/7cbace3147007a98bc5e74d93edb0312.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/754df8f8191ec7b96feccf20630c7e1d.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/fc292e4f506f9cac18d4c3327d08ab06.jpg</image_url>
-            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/04/f3ee099d024e9793e29ccff0e57d4b5a.jpg</image_url>
-        </images>
-        <properties>
-            <property attribute="property_2" label="Газ">Есть</property>
-            <property attribute="property_18" label="Ремонт">косметический ремонт</property>
-            <property attribute="property_44" label="тип дополнительный">в рекламе</property>
-            <property attribute="property_52" label="Отопление">централизованное</property>
-            <property attribute="property_59" label="ексклюзив">Да</property>
-        </properties>
-        <user>
-            <email>proekt6@i.ua</email>
-            <name>Андрей</name>
-            <phones>
-                <phone>380971732450</phone>
-            </phones>
-        </user>
-        <tags>
-            <tag>эксклюзив</tag>
-            <tag>тильги</tag>
-        </tags>
-        <created_at>2026-04-26T17:02:59+03:00</created_at>
-        <updated_at>2026-09-10T13:35:57+03:00</updated_at>
-    </item>
-    <item internal-id="86">
-        <status>active</status>
-        <is_new_building>0</is_new_building>
-        <article>83</article>
-        <title>Продам 1-к квартира на Івана Авраменка (Корнійчука) бульвар Вечірній</title>
-        <description>Продається 1-к квартира на Вечірньому бульварі по вул. Івана Авраменка (Корнійчука).&#13;
-&#13;
-Поверх: 8/9, квартира тепла та не кутова.&#13;
-&#13;
-Планування покращене, функціональне: кімната окремо, великий коридор, затишна кухня, S 35/17/8м2.&#13;
-&#13;
-Стан: житловий; вікна та труби м/п, сантехніка працює, ванна є, залізні вхідні двері, підлога – лінолеум, балкон не засклений.&#13;
-&#13;
-Квартира продається з меблями та технікою.&#13;
-&#13;
-Кондиціонер та бойлер.&#13;
-&#13;
-Лічильники на воду, газ, світло.&#13;
-&#13;
-Теплолічильник на будинку.&#13;
-&#13;
-Поруч є все для комфортного життя.&#13;
-&#13;
-Боргів, прописаних та проблем немає.&#13;
-&#13;
-Зацікавились? Телефонуйте!&#13;
-&#13;
- ID: 83&#13;
-Є відеоогляд https://youtu.be/MIr6nQzF7X4</description>
-        <category value="1">Жилая недвижимость</category>
-        <realty_type value="1">Квартира</realty_type>
-        <deal value="1">Продажа</deal>
-        <location>
-            <country value="1">Україна</country>
-            <region value="1658">Днепропетровская область</region>
-            <county value="1753">Криворожский горсовет</county>
-            <city value="1757">Кривой Рог</city>
-            <borough value="1757">Кривой Рог</borough>
-            <district value="7887">Саксаганский</district>
-            <street value="7597">Корнейчука</street>
-            <street_type value="street">улица</street_type>
-            <map_lat>47.9361787</map_lat>
-            <map_lng>33.4272532</map_lng>
-            <landmark></landmark>
-            <region_uk value="1658">Дніпропетровська область</region_uk>
-            <county_uk value="1753" visible="1">Криворізька міськрада</county_uk>
-            <city_uk value="1757">Кривий Ріг</city_uk>
-            <borough_uk value="Кривой Рог">Кривий Ріг</borough_uk>
-            <district_uk value="7887">Саксаганський</district_uk>
-            <street_uk value="7597">Корнійчука</street_uk>
-            <street_type_uk value="street">вулиця</street_type_uk>
         </location>
         <total_floors>9</total_floors>
-        <floor>8</floor>
-        <area_total>35</area_total>
+        <floor>4</floor>
+        <area_total>32</area_total>
         <area_living>17</area_living>
-        <area_kitchen>8</area_kitchen>
+        <area_kitchen>7.5</area_kitchen>
         <room_count>1</room_count>
-        <price type="per_object" currency="USD">10900</price>
+        <price type="per_object" currency="USD">13000</price>
         <images>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/08324a8ece4109ae3e7d80c30e1568c6.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/d685d35bc7af528f740a8c784a067439.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/56d11508969d47b6d780d58c9cccc0aa.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/0a6efb6286e5f6f3fe0d282046ac2833.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/657445529f459871ba1b3da7114f1cf3.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/5e10e83b6e61fb9fa1ecbf3555f80316.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/3311be04dabe6d700475d86830dd3dd4.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/feba70cb83e5e868f3994be590cb86ce.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/92c56a95baf1a27ca0e50f668fd01424.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/10573016f7a0e4eea1eab182ec78562b.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/02ebbadfd1c1fa10173eba539fc68149.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/01b702eef5520314d7321f4f6a7e9d97.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/c6134a112e48449799e13f24fc67285b.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/3726d9a9ae42898817d71ade487731da.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/c81ed3df67e812a7f36c7645385728f6.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/e3ca786414737a56abacb3860a658314.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/ac2b174c36f9a7f1e61a7a77ab3deba2.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/0355e2f0ddb400415eeec7fb44112d96.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/db79dd58d458bb9212d3e1ffcc3bd209.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/3c1e5a65ea155e381bfb2670504be648.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/ca9ec2bbaca74ec9285a11b463d20a81.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/eb5b8368c9a0c6a244cf9478a6e8a2e7.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/bb30962caae123398f7c74f77088ef89.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/8dc35a95d91b0d4ae6eb04d37e7e9b57.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/34609907f81c73059f0d2ae1e8f6278d.jpg</image_url>
         </images>
         <properties>
-            <property attribute="property_2" label="Газ">Есть</property>
-            <property attribute="property_18" label="Ремонт">без ремонта</property>
+            <property attribute="property_18" label="Ремонт">косметический ремонт</property>
             <property attribute="property_52" label="Отопление">централизованное</property>
             <property attribute="property_59" label="ексклюзив">Да</property>
         </properties>
@@ -5167,30 +5317,41 @@ ID 30&#13;
             </phones>
         </user>
         <tags>
-            <tag>эксклюзив</tag>
+            <tag>восточный 1</tag>
         </tags>
-        <created_at>2026-07-15T10:58:45+03:00</created_at>
-        <updated_at>2026-09-24T23:12:18+03:00</updated_at>
+        <created_at>2026-07-14T17:37:54+03:00</created_at>
+        <updated_at>2026-10-08T15:16:07+03:00</updated_at>
     </item>
-    <item internal-id="88">
+    <item internal-id="93">
         <status>active</status>
         <is_new_building>0</is_new_building>
-        <article>85</article>
-        <title>Продаж 3-кімнатної квартири на Сонячному</title>
-        <description> Продаж затишної 3-кімнатної квартири на Сонячному, (навпроти школи №119)&#13;
+        <article>90</article>
+        <title> Продам 3-к квартира мікрорайон Сонячний (можна по сертифікату)</title>
+        <description> Продаж 3-кімнатної квартири на Сонячному (Саксаганський район)&#13;
 &#13;
-Якщо ви шукаєте комфортну квартиру для сімейного проживання в районі з розвиненою інфраструктурою, цей варіант вартий вашої уваги.&#13;
+Пропонується до продажу затишна 3-кімнатна квартира за адресою: мкрн. Сонячний, 11.&#13;
 &#13;
-Квартира має загальну площу 64 м². Не кутова, тепла й дуже світла. Простора кухня стане чудовим місцем для сімейних вечерь, а з вікон кухні та вітальні відкривається гарний панорамний вид, який не перекривають інші будівлі. Планування практичне: вікна виходять на дві сторони, є окремі балкон і лоджія.&#13;
+Квартира в гарному житловому стані, виконаний якісний ремонт. Усі меблі та побутова техніка залишаються новому власнику, тому можна одразу заселятися без додаткових витрат.&#13;
 &#13;
-Житло повністю готове до проживання. Виконано якісний ремонт, встановлено металопластикові вікна, замінено міжкімнатні двері, встановлено новий кондиціонер. Балкон і лоджія також відремонтовані та засклені сучасними металопластиковими конструкціями.&#13;
+Уся техніка справна та готова до використання. Квартира дуже тепла, суха, без плісняви та сторонніх запахів. Не кутова. Планування роздільне, одна кімната прохідна. Є засклений балкон із виходом із вітальні.&#13;
 &#13;
-Квартира продається з усіма необхідними меблями та технікою. Новим власникам залишаються нова пральна машина, холодильник із системою No Frost, бойлер, нове ліжко, шафа-купе та повністю облаштована дитяча кімната.&#13;
+По всій квартирі встановлені металопластикові вікна. Замінені електропроводка, каналізаційні стояки, труби водопостачання та водовідведення. Чавунні радіатори й труби опалення перебувають у гарному стані. Санвузол роздільний. Встановлені всі необхідні лічильники.&#13;
 &#13;
-Будинок розташований у районі з чудово розвиненою інфраструктурою. У кількох хвилинах пішки знаходяться школи, дитячі садки, супермаркети, магазини та зупинки громадського транспорту.&#13;
+Будинок обслуговується ЖЕКом. У під'їзді встановлені металопластикові вікна, проживають порядні сусіди. Двір доглянутий, під'їзні шляхи асфальтовані.&#13;
 &#13;
-Ця квартира стане відмінним вибором як для комфортного проживання, так і для вигідної здачі в оренду - без необхідності додаткових вкладень.&#13;
-ID 85</description>
+Квартира без боргів, ніхто не зареєстрований. Документи повністю готові до продажу.&#13;
+&#13;
+Будинок розташований у тихому місці, подалі від проїжджої частини, тому шум транспорту не турбуватиме.&#13;
+&#13;
+Поруч є все необхідне для комфортного життя: річка, супермаркети АТБ і Varus, банк, кафе, лікарня, зупинки громадського транспорту, швидкісний трамвай («метро»), ринок, школа, дитячі садки та різноманітні магазини.&#13;
+&#13;
+Працюємо з державними програмами.&#13;
+&#13;
+Фото квартири по запросу.&#13;
+&#13;
+Телефонуйте, щоб дізнатися більше або домовитися про перегляд!&#13;
+&#13;
+ID 90</description>
         <category value="1">Жилая недвижимость</category>
         <realty_type value="1">Квартира</realty_type>
         <deal value="1">Продажа</deal>
@@ -5203,8 +5364,8 @@ ID 85</description>
             <district value="7887">Саксаганский</district>
             <street value="14366">Солнечный микрорайон</street>
             <street_type value="street">улица</street_type>
-            <map_lat>47.9558908</map_lat>
-            <map_lng>33.4454888</map_lng>
+            <map_lat>47.9551645</map_lat>
+            <map_lng>33.4483399</map_lng>
             <landmark>солнечный</landmark>
             <region_uk value="1658">Дніпропетровська область</region_uk>
             <county_uk value="1753" visible="1">Криворізька міськрада</county_uk>
@@ -5215,30 +5376,28 @@ ID 85</description>
             <street_type_uk value="street">вулиця</street_type_uk>
         </location>
         <total_floors>9</total_floors>
-        <floor>6</floor>
+        <floor>8</floor>
         <area_total>64</area_total>
         <area_living>40</area_living>
-        <area_kitchen>10</area_kitchen>
+        <area_kitchen>9</area_kitchen>
         <room_count>3</room_count>
         <price type="per_object" currency="USD">33000</price>
         <images>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/3f644a8499304183292a4a3689acf169.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/cb27910dd5b006b1ca32b6c026642019.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/e46bd1f909e71a285284d7348e915807.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/79ab44645101bce37fd5731518a455e9.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/92dd3f6bd0f6720c08ec2134855381c8.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/15d2bce084395be536af33c816b8ada0.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/19fd6c8c97fae10d953d711e2fe80e4c.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/e2085f8eef3b3260aebf483327dc4796.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/2004ec0a9abeb4999b4adf8ee422e729.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/0be62ca3c3faeb3d525254cda6e42f53.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/012d09323b05ac359772ffd28c3c1e32.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/cedd9306667920bfc254db51a455e06b.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/e1b1cfafa3b277ac662bc86398b11f6a.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/09f69348267dd16a2b373f895c5c7eef.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/1ce620aec6abcb5f3b8e4aab0dda15c3.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/c2f1ab1a64e4148ddccdbd670c63e5f5.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/96fd2a08529d21abf35272c442742417.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/805cedb92f5ece682d9c58f71f949965.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/66eb06328ca23c546cfaefd0bddf2bf5.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/47a5c329c156a50d6ed56ec697f4af6b.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/07df39dae86eee40fbe41d5e023d34cd.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/5200d10998e19f765122434cd4482668.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/2a36b8d3818a35db2d224af7afd4e867.jpg</image_url>
         </images>
         <properties>
             <property attribute="property_2" label="Газ">Есть</property>
             <property attribute="property_18" label="Ремонт">косметический ремонт</property>
-            <property attribute="property_44" label="тип дополнительный">в рекламе</property>
             <property attribute="property_51" label="дополнительно">теневая база</property>
             <property attribute="property_52" label="Отопление">централизованное</property>
         </properties>
@@ -5252,30 +5411,36 @@ ID 85</description>
         <tags>
             <tag>солнечный</tag>
         </tags>
-        <created_at>2026-07-17T12:38:59+03:00</created_at>
-        <updated_at>2026-09-18T12:19:15+03:00</updated_at>
+        <created_at>2026-07-25T19:47:32+03:00</created_at>
+        <updated_at>2026-08-09T21:07:38+03:00</updated_at>
     </item>
-    <item internal-id="128">
+    <item internal-id="98">
         <status>active</status>
         <is_new_building>0</is_new_building>
-        <article>125</article>
-        <title>Продаж / Квартира / вул. 5-й Зарічний, Покровський, Кривий Ріг</title>
-        <description>Кривий Ріг. Пропонується до продажу простора 3-кімнатна квартира (чешка) в середині мікрорайону Зарічний (5-й Зарічний), Покровський район.&#13;
+        <article>95</article>
+        <title>Продається  3х кімнатна квартира з ремонтом на мкр Гірницький</title>
+        <description> Простора 3-кімнатна квартира на м-ні Гірницький - готова до комфортного життя!&#13;
 &#13;
-Квартира знаходиться на 2 поверсі 9-поверхового будинку. Не кутова, тепла та світла. Продумане планування включає кухню площею 9 м², вікна на дві сторони будинку, окремі лоджію та балкон.&#13;
-Будинок із доглянутою прибудинковою територією та чистим під’їздом. Однією з важливих переваг є стабільне електропостачання - під час аварійних або екстрених відключень світло не вимикають.&#13;
+Пропонується до продажу затишна трикімнатна квартира загальною площею 66 м², розташована на 5-му поверсі 9-поверхового будинку.&#13;
 &#13;
-Квартира з ремонтом меблями та технікой.&#13;
-Встановлено всі необхідні лічильники, є бойлер.&#13;
+Продумане планування забезпечує максимальний комфорт: усі кімнати ізольовані.&#13;
+ Світла вітальня облаштована шкіряним диваном і кріслами, а також має вихід на лоджію з місткою шафою.&#13;
 &#13;
-Мікрорайон комфортний для проживання та вважається одним із найкращих у місті. Поряд розташовані торговий центр, Терра, супермаркети, магазини, аптеки, медичні заклади, школи, дитячі садки, річка. Зручне транспортне сполучення: неподалік знаходиться зупинка звідки легко дістатися до будь-якої частини міста, в шаговій доступності швидкісний трамвай.&#13;
+Дві окремі спальні повністю готові до використання. Перша обладнана великим двоспальним ліжком, місткими шафами та виходом на простору лоджію з ламінованою підлогою й додатковими місцями для зберігання. Друга спальня укомплектована розкладним диваном і шафою для одягу. Стіни житлових кімнат і коридору оздоблені якісними шпалерами.&#13;
 &#13;
-Документи повністю підготовлені до продажу, заборгованостей немає.&#13;
-Можливе швидке оформлення угоди.&#13;
+Кухня площею 9 м² повністю мебльована та оснащена всією необхідною технікою: варильною поверхнею, духовою шафою, витяжкою, двокамерним холодильником, повнорозмірною посудомийною машиною та мікрохвильовою піччю. Робочу зону оформлено сучасним скіналі із загартованого скла. Для чистої питної води встановлена система зворотного осмосу.&#13;
 &#13;
-Телефонуйте, щоб домовитися про перегляд: 0971732450&#13;
-ID 125&#13;
-Відеоогляд квартири https://youtu.be/G-sBFoEvdmk</description>
+У квартирі виконано якісне оздоблення: на кухні та у ванній кімнаті покладено плитку, у житлових кімнатах, коридорі й лоджіях — ламінат. Натяжні стелі створюють сучасний вигляд інтер'єру. Встановлені металопластикові вікна з якісними склопакетами KBE.&#13;
+&#13;
+Санвузол роздільний, облицьований плиткою, сантехніка повністю справна. Новим власникам залишається пральна машина.&#13;
+&#13;
+Оселя доглянута, тепла, світла та охайна. Квартира не потребує жодних додаткових вкладень - можна одразу заїжджати та жити. Під'їзд чистий, будинок доглянутий, сусіди спокійні та привітні.&#13;
+&#13;
+Локація - одна з головних переваг. У кількох хвилинах ходьби знаходяться зупинки громадського транспорту, школи, дитячі садки, ринок, супермаркети, продуктові магазини, поштові відділення та банківські установи. Усе необхідне для комфортного повсякденного життя розташоване у пішій доступності.&#13;
+&#13;
+ Квартиру можна придбати за державною програмою «єВідновлення».&#13;
+ID 95&#13;
+Відеоогляд https://youtu.be/cPjTLZ1ZCYQ</description>
         <category value="1">Жилая недвижимость</category>
         <realty_type value="1">Квартира</realty_type>
         <deal value="1">Продажа</deal>
@@ -5285,378 +5450,57 @@ ID 125&#13;
             <county value="1753">Криворожский горсовет</county>
             <city value="1757">Кривой Рог</city>
             <borough value="1757">Кривой Рог</borough>
-            <district value="7886">Покровский</district>
-            <street value="14267">5-й Заречный</street>
+            <district value="7887">Саксаганский</district>
+            <street value="14367">Горняцкий микрорайон</street>
             <street_type value="street">улица</street_type>
-            <map_lat>47.9991926</map_lat>
-            <map_lng>33.4835523</map_lng>
-            <landmark>5 заречный</landmark>
+            <map_lat>47.9657305</map_lat>
+            <map_lng>33.4543096</map_lng>
+            <landmark>горняцкий</landmark>
             <region_uk value="1658">Дніпропетровська область</region_uk>
             <county_uk value="1753" visible="1">Криворізька міськрада</county_uk>
             <city_uk value="1757">Кривий Ріг</city_uk>
             <borough_uk value="Кривой Рог">Кривий Ріг</borough_uk>
-            <district_uk value="7886">Покровський</district_uk>
-            <street_uk value="14267">5-й Зарічний</street_uk>
+            <district_uk value="7887">Саксаганський</district_uk>
+            <street_uk value="14367">Гірницький мікрорайон</street_uk>
             <street_type_uk value="street">вулиця</street_type_uk>
         </location>
         <total_floors>9</total_floors>
-        <floor>2</floor>
-        <area_total>67</area_total>
-        <area_living>47</area_living>
-        <area_kitchen>9</area_kitchen>
-        <room_count>3</room_count>
-        <price type="per_object" currency="USD">40500</price>
-        <images>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/d6452ddbf2982b129536216dd734d16b.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/12a057c4877190b910768bc5f3f9b825.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/5ab842f5c22bf2128905842f11568d20.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/cbde787ffccb30f6ef620a19955f035f.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/cf53225420ad7eff3d2e5018b08dbc4c.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/cbbde3e6655f684a727f8e928dcebd2e.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/f86d215320cbfee5beb7e52a8bb53c85.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/015a1e2986fe847c07637397439c0485.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/3ead73389e7aa329874febe62efdc5d7.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/f16dc4215d238772fa530bef0fd52e88.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/f992ffc1b2b373e0bad1458c24af956f.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/16844bcb8a4c30155809dc428aa85f41.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/a4904b1665018eebd639852d72fcaf9b.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/f4252b6811406b7f8b5408b547dccb09.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/d744d333a761a8d9380da7c009d92964.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/e8ee8bf57e50ebce6dc90705928eba51.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/a16dd4ff7a52f0c83971d31419365097.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/438efe50951d2f5483c8612e9aecff41.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/06250b7c9cc17e83b1fc373f4b41ee29.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/8458bb144badb666ecde29794cef3c19.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/f0a0055c2dc12148651c3879faf66ceb.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/769ba22dfd835ce61cc7b1794c83017c.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/1b12e7a12c45e13c478f029f82282f5a.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/76628eb84185388960ad315347084756.jpg</image_url>
-        </images>
-        <properties>
-            <property attribute="property_2" label="Газ">Есть</property>
-            <property attribute="property_18" label="Ремонт">косметический ремонт</property>
-            <property attribute="property_44" label="тип дополнительный">в рекламе</property>
-            <property attribute="property_52" label="Отопление">централизованное</property>
-            <property attribute="property_59" label="ексклюзив">Да</property>
-        </properties>
-        <user>
-            <email>proekt6@i.ua</email>
-            <name>Андрей</name>
-            <phones>
-                <phone>380971732450</phone>
-            </phones>
-        </user>
-        <tags>
-            <tag>эксклюзив</tag>
-            <tag>5 заречный</tag>
-        </tags>
-        <created_at>2026-08-31T12:42:29+03:00</created_at>
-        <updated_at>2026-10-31T20:09:29+02:00</updated_at>
-    </item>
-    <item internal-id="133">
-        <status>active</status>
-        <is_new_building>0</is_new_building>
-        <article>130</article>
-        <title>Продаж / Квартира / вул. 5-й Зарічний, Покровський, Кривий Ріг</title>
-        <description>Кривий Ріг. 5-й Зарічний, Бродвей - продається затишна видова 3-кімнатна квартира&#13;
-&#13;
-Пропонується простора 3-кімнатна квартира з покращеним плануванням у комфортному районі міста.&#13;
-&#13;
-Основні характеристики:&#13;
-&#13;
-3 кімнати, усі роздільні, квартира на дві сторони.&#13;
-&#13;
-Виконано ремонт.&#13;
-&#13;
-Велика кухня з меблями та технікою.&#13;
-&#13;
-Сумісний санвузол із ремонтом.&#13;
-&#13;
-Душова кабіна, бойлер та сушарка.&#13;
-&#13;
-Два балкони:&#13;
-&#13;
-перший - після ремонту, обшитий та засклений металопластиковими вікнами;&#13;
-&#13;
-другий - після ремонту, утеплений, обшитий, із теплою підлогою.&#13;
-&#13;
-У квартирі залишаються всі меблі та техніка.&#13;
-&#13;
-Ремонт та комунікації:&#13;
-&#13;
-Металопластикові вікна та труби.&#13;
-&#13;
-Нова електропроводка.&#13;
-&#13;
-Підлога - лінолеум.&#13;
-&#13;
-Чавунні радіатори.&#13;
-&#13;
-Лічильники на воду, газ та електроенергію.&#13;
-&#13;
-Теплолічильник на будинок.&#13;
-&#13;
-Будинок ОСББ.&#13;
-&#13;
-Переваги району:&#13;
-5-й Зарічний - один із найзеленіших та екологічно комфортних районів Кривого Рогу. Поруч річка, зелена зона, чисте повітря та все необхідне для комфортного життя.&#13;
-&#13;
-У пішій доступності:&#13;
-&#13;
-дитячі садки та школи;&#13;
-&#13;
-супермаркети «Терра», «АТБ», «Варус»;&#13;
-&#13;
-«Будмаркет 33м²» та інші магазини;&#13;
-&#13;
-зупинки громадського транспорту;&#13;
-&#13;
-станція швидкісного трамвая.&#13;
-&#13;
-Квартира повністю готова до проживання - меблі та техніка залишаються.&#13;
-&#13;
-Зацікавились? Телефонуйте, та записуйтесь на перегляд.&#13;
-&#13;
-Запрошую до співпраці власників нерухомості. Допоможу швидко та вигідно продати вашу нерухомість.&#13;
-ID 130&#13;
-Є відеоогляд https://youtu.be/GZk3O3ZDp1g</description>
-        <category value="1">Жилая недвижимость</category>
-        <realty_type value="1">Квартира</realty_type>
-        <deal value="1">Продажа</deal>
-        <location>
-            <country value="1">Україна</country>
-            <region value="1658">Днепропетровская область</region>
-            <county value="1753">Криворожский горсовет</county>
-            <city value="1757">Кривой Рог</city>
-            <borough value="1757">Кривой Рог</borough>
-            <district value="7886">Покровский</district>
-            <street value="14267">5-й Заречный</street>
-            <street_type value="street">улица</street_type>
-            <map_lat>47.9974309</map_lat>
-            <map_lng>33.4842454</map_lng>
-            <landmark>5 заречный</landmark>
-            <region_uk value="1658">Дніпропетровська область</region_uk>
-            <county_uk value="1753" visible="1">Криворізька міськрада</county_uk>
-            <city_uk value="1757">Кривий Ріг</city_uk>
-            <borough_uk value="Кривой Рог">Кривий Ріг</borough_uk>
-            <district_uk value="7886">Покровський</district_uk>
-            <street_uk value="14267">5-й Зарічний</street_uk>
-            <street_type_uk value="street">вулиця</street_type_uk>
-        </location>
-        <total_floors>9</total_floors>
-        <floor>9</floor>
-        <area_total>62</area_total>
+        <floor>6</floor>
+        <area_total>66</area_total>
         <area_living>40</area_living>
         <area_kitchen>9</area_kitchen>
         <room_count>3</room_count>
-        <price type="per_object" currency="USD">30000</price>
+        <price type="per_object" currency="USD">45000</price>
         <images>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/c537bc7bfa5e09bcc3e0d94301d2c172.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/6db6ad3260829695accc896774ffdf76.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/9eebd4d5458061cc52cba976a81b150e.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/2f19fd6cea305d8d73c5f664349eaf6f.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/e0877ad78246b88bb4aca678647c8db4.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/db5413010bf3d6b57e30cc8c66974b14.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/43bc60d2fbbe6401bc238ad09d8139fd.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/e9ecf8ffe1b5440eabbb700e9baa1507.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/8a521d6838aeb00e8243e09e7f59b52c.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/60e2aae516e6b0969ed70b1ddb85da8c.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/14ffb83671899ce60d273b9fd2db4d8c.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/b0d691699e3b16af07f4360d0308a49d.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/5260c87bc4600cc86e8853c587b99ce4.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/4c8ccf1db7109023c685d0b9441c4972.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/67b359e1eda3eff7219a048e018081cd.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/08580605b340a885f9a566e353410576.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/8c1c7056b961e8331790f8837459baf6.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/47d60307fa3122a8c989fa3c92438bf2.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/37f13dcdc67366e342f584db1769ecff.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/df0df2a0c84c036cd55e7de2dcc6268a.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/89802b91f6f88f0eba0509d976e72ee5.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/5086ec10971c525445195b7b09affb3d.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/ce527428fefb80f916eb58c2c1935ed9.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/bf393c2b9cce214bfee7a466b8378a75.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/b69e3c473a3304388df63d3f79ceb01a.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/e6bbcd12bee67c0a17d24d5e497b6e0f.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/49344387837441b271ad76c1de98c685.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/bb9de89ad3181c38a7e3df08ba8963ef.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/50836d0b39a4926de29d6a693cb1a8ed.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/77eaa81e49f69fa71dd3b66636d10bbc.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/93b2fd89f3731b95af5ca014027e57a7.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/24258f4eb40867784695f2681057cd65.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/b20150d84db389579d9f21fc82ada94a.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/4d5692c8d01975e0688dc819fbedef55.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/a79b4528ab4cb1d8d6acae5e04f9a547.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/3722ec307579770968c96448f42b6209.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/6915fd982897b0d8324ad6e2491f5d61.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/e6fb15c371f9dc7478fc8dde7a534d29.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/65aeab04d82121fbef480fc0774b6bf1.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/894f91270bea484fb8b70d9964c4b738.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/5aefb41d48a7f3812e3c62a9aee6a199.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/ed83b5e6bcdfcb3eb50fdcfa8b7e8031.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/1659538f392ecb128abd319c7ad743a5.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/a9f2969d689de74097d751a9fdb86620.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/b9c52be44e680c7ddb7cd95152563caf.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/5d61b7dd4b36639126d4fede3e9318f5.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/c21310410a098bc8da07e0e3d02e4c3c.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/69819f7a6d9dbd86583bbb89d8e1a816.jpg</image_url>
         </images>
         <properties>
             <property attribute="property_2" label="Газ">Есть</property>
-            <property attribute="property_18" label="Ремонт">косметический ремонт</property>
-            <property attribute="property_52" label="Отопление">централизованное</property>
-            <property attribute="property_59" label="ексклюзив">Да</property>
-        </properties>
-        <user>
-            <email>proekt6@i.ua</email>
-            <name>Андрей</name>
-            <phones>
-                <phone>380971732450</phone>
-            </phones>
-        </user>
-        <tags>
-            <tag>5 заречный</tag>
-        </tags>
-        <created_at>2026-09-15T21:07:12+03:00</created_at>
-        <updated_at>2026-09-15T21:16:12+03:00</updated_at>
-    </item>
-    <item internal-id="134">
-        <status>active</status>
-        <is_new_building>0</is_new_building>
-        <article>131</article>
-        <title>Продаж / Квартира / вул. Ватутина (Федора Караманіц), Покровський, Кривий Ріг</title>
-        <description>Продам затишну 3-х кімнатну квартиру на 129 кварталі по вул. Федора Караманіц (Ватутина).&#13;
-Квартира світла та тепла, одна кімната прохідна, санвузол окремо, є дві великі лоджії.&#13;
-Квартира в житловому стані. Площа: 65/45/7м2&#13;
-Установлений бойлер.&#13;
-У квартирі встановлені лічильники на воду /газ/світло. На будинку теплолічильник.&#13;
-Хороше місце розташування будинку. Поруч дитсадок, школа, у кроковій доступності АТБ, Терра, безліч інших магазинів, зупинки транспорту, паркова зона, річка.&#13;
-Зацікавились? Телефонуйте, та записуйтесь на перегляд.&#13;
-Запрошую до співпраці власників нерухомості!&#13;
-Продаю швидко та вигідно!&#13;
-ID 131&#13;
-Є відеоогляд https://youtu.be/ucS0ZSr2dEo</description>
-        <category value="1">Жилая недвижимость</category>
-        <realty_type value="1">Квартира</realty_type>
-        <deal value="1">Продажа</deal>
-        <location>
-            <country value="1">Україна</country>
-            <region value="1658">Днепропетровская область</region>
-            <county value="1753">Криворожский горсовет</county>
-            <city value="1757">Кривой Рог</city>
-            <borough value="1757">Кривой Рог</borough>
-            <district value="7886">Покровский</district>
-            <street value="7520">Ватутина</street>
-            <street_type value="street">улица</street_type>
-            <map_lat>48.0089595</map_lat>
-            <map_lng>33.4853663</map_lng>
-            <landmark>129 квартал</landmark>
-            <region_uk value="1658">Дніпропетровська область</region_uk>
-            <county_uk value="1753" visible="1">Криворізька міськрада</county_uk>
-            <city_uk value="1757">Кривий Ріг</city_uk>
-            <borough_uk value="Кривой Рог">Кривий Ріг</borough_uk>
-            <district_uk value="7886">Покровський</district_uk>
-            <street_uk value="7520">Ватутіна</street_uk>
-            <street_type_uk value="street">вулиця</street_type_uk>
-        </location>
-        <total_floors>9</total_floors>
-        <floor>7</floor>
-        <area_total>65</area_total>
-        <area_living>45</area_living>
-        <area_kitchen>7</area_kitchen>
-        <room_count>3</room_count>
-        <price type="per_object" currency="USD">17000</price>
-        <images>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/31bd96b78dfa650dae286952f4eeeb4d.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/b219d2b82223989928f4d50e24d2ae1c.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/a8e139258da8c7bf985dbf5f8493b0b5.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/623510ebe546c7029e66be0abd7cd0cb.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/4eb0c3aaf47a5298a57a6d09fc775ba5.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/ff5871e64570c69dc3a0c446c6f2a3ec.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/c0dc434ef2678aaf4280b8d4249abea5.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/db9afeb077a9c8e1c6cf1c6ab486cf5f.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/62f072e9e678596810d4b61218153646.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/50fcb681a4d3117a29419836fb281611.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/d7486a9bf55479d5094d48d65e9a3417.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/7d487500d7339e117b81788b0084bd86.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/422e6bc4fadf587d7cc58afd7f83c60d.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/1272f4a4a796c02717183c2b65ffa7d9.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/940672ba684ca72ac8a7c4f5ca169afa.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/a38d9971dc61bc058fd78f82d7c8ecc2.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/2285eec63ae1fdb2f3f397c0dcaaa4ea.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/e579c8d5ddba4b55080dd89facb5e745.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/571d755c7fbb1596030beff4ba789ddc.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/0976b21c267036c02ba884439eb950ce.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/daf31223949dea4bd775dbe054445374.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/b6014348d2f265d9181148ca71e44929.jpg</image_url>
-        </images>
-        <properties>
-            <property attribute="property_2" label="Газ">Есть</property>
-            <property attribute="property_18" label="Ремонт">без ремонта</property>
-            <property attribute="property_52" label="Отопление">централизованное</property>
-        </properties>
-        <user>
-            <email>proekt6@i.ua</email>
-            <name>Андрей</name>
-            <phones>
-                <phone>380971732450</phone>
-            </phones>
-        </user>
-        <tags>
-            <tag>129 квартал</tag>
-        </tags>
-        <created_at>2026-09-16T09:54:34+03:00</created_at>
-        <updated_at>2026-09-16T10:25:49+03:00</updated_at>
-    </item>
-    <item internal-id="141">
-        <status>active</status>
-        <is_new_building>0</is_new_building>
-        <article>138</article>
-        <title>Продаж / Квартира / 5-й Зарічний, Покровський, Кривий Ріг</title>
-        <description>Продаж 2-кімнатної квартири, 5-й Зарічний, Кривий Ріг&#13;
-Пропонується до продажу 2-кімнатна квартира на 5-му Зарічному, на початку Бродвею, у зручному районі поруч із ТРЦ «Терра».&#13;
-&#13;
-Квартира тепла, затишна та не кутова. Розташована на 7-му поверсі 9-поверхового будинку. &#13;
-З квартири відкривається гарний вид, вікна на Бродвей.&#13;
-&#13;
-Про квартиру:&#13;
-&#13;
-замінені всі вікна на металопластикові, крім балконного блоку;&#13;
-&#13;
-санвузол оновлений;&#13;
-&#13;
-квартира під ремонт - чудова можливість облаштувати житло на свій смак;&#13;
-&#13;
-квартира в звичайному житловому стані, потребує оновлення;&#13;
-&#13;
-спокійні та привітні сусіди.&#13;
-&#13;
-Поруч є все необхідне для комфортного життя: школа, дитячий садочок, ТРЦ «Терра», аптека, банкомат, ринок, паркова зона, дитячий майданчик, магазини, кав'ярні та торговий будинок.&#13;
-&#13;
-Зручне розташування, розвинена інфраструктура та можливість зробити ремонт під себе.&#13;
-&#13;
-Зацікавила квартира? Телефонуйте - домовимося про перегляд!&#13;
-ID 138</description>
-        <category value="1">Жилая недвижимость</category>
-        <realty_type value="1">Квартира</realty_type>
-        <deal value="1">Продажа</deal>
-        <location>
-            <country value="1">Україна</country>
-            <region value="1658">Днепропетровская область</region>
-            <county value="1753">Криворожский горсовет</county>
-            <city value="1757">Кривой Рог</city>
-            <borough value="1757">Кривой Рог</borough>
-            <district value="7886">Покровский</district>
-            <street value="14267">5-й Заречный</street>
-            <street_type value="street">улица</street_type>
-            <map_lat>47.998975</map_lat>
-            <map_lng>33.4828607</map_lng>
-            <landmark>5 заречный</landmark>
-            <region_uk value="1658">Дніпропетровська область</region_uk>
-            <county_uk value="1753" visible="1">Криворізька міськрада</county_uk>
-            <city_uk value="1757">Кривий Ріг</city_uk>
-            <borough_uk value="Кривой Рог">Кривий Ріг</borough_uk>
-            <district_uk value="7886">Покровський</district_uk>
-            <street_uk value="14267">5-й Зарічний</street_uk>
-            <street_type_uk value="street">вулиця</street_type_uk>
-        </location>
-        <total_floors>9</total_floors>
-        <floor>7</floor>
-        <area_total>45</area_total>
-        <area_living>27</area_living>
-        <area_kitchen>7</area_kitchen>
-        <room_count>2</room_count>
-        <price type="per_object" currency="USD">15500</price>
-        <images>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/ebeca7dcb6ce9098069f7d555b009347.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/e486f1ec4b262bf937ecb841279caeef.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/cb9e3c1b995b7f2ae6aad336bb0707a6.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/78e46d398d2fa2c0dc210609fd488ab4.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/99763df8acdd7fd4028c4ccb99403ab0.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/e7b15b6b484fb011e6b75e6deeb62502.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/fb0e29cddc1857c063c2988e1d854b2c.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/6cad8c2e9ef73e674d622c64a2564cff.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/86c728f76bc12da349a6e553186da4cd.jpg</image_url>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/ff948ce44079142d76f4bab07396b2d2.jpg</image_url>
-        </images>
-        <properties>
-            <property attribute="property_2" label="Газ">Есть</property>
-            <property attribute="property_18" label="Ремонт">частичный ремонт</property>
+            <property attribute="property_18" label="Ремонт">евроремонт</property>
+            <property attribute="property_44" label="тип дополнительный">в рекламе</property>
             <property attribute="property_51" label="дополнительно">теневая база</property>
             <property attribute="property_52" label="Отопление">централизованное</property>
         </properties>
@@ -5668,9 +5512,165 @@ ID 138</description>
             </phones>
         </user>
         <tags>
+            <tag>горняцкий</tag>
+        </tags>
+        <created_at>2026-07-26T16:05:56+03:00</created_at>
+        <updated_at>2026-09-11T19:24:25+03:00</updated_at>
+    </item>
+    <item internal-id="144">
+        <status>active</status>
+        <is_new_building>0</is_new_building>
+        <article>141</article>
+        <title>Продаж / Квартира / вул. 5-й Зарічний, Покровський, Кривий Ріг</title>
+        <description>Кривий Ріг, мікрорайон 5 Зарічний, район Бродвею - продається гарна 2-кімнатна квартира!&#13;
+&#13;
+Пропонується затишна 2-кімнатна квартира на комфортному 4-му поверсі 9-поверхового будинку.&#13;
+&#13;
+Площа: 47 м² / 31 м² / 7 м².&#13;
+&#13;
+Квартира в житловому стані, не кутова. Усі вікна - металопластикові. Встановлені лічильники, є бойлер, на будинку теплолічильник. &#13;
+&#13;
+Квартира дуже світла, тепла та комфортна для проживання.&#13;
+&#13;
+Будинок розташований у зручному місці, поряд &quot;Терра&quot;, &quot;Дивоцвіт&quot;, та безліч магазинів. &#13;
+Поруч гарна транспортна розв'язка, в кроковій доступності станція швидкісного трамвая.&#13;
+&#13;
+Боргів немає.&#13;
+Документи готові до продажу. &#13;
+&#13;
+Зацікавила пропозиція? Телефонуйте - домовимося про перегляд!&#13;
+ID 141&#13;
+Є відеоогляд https://youtube.com/shorts/V97_byJ8sEE</description>
+        <category value="1">Жилая недвижимость</category>
+        <realty_type value="1">Квартира</realty_type>
+        <deal value="1">Продажа</deal>
+        <location>
+            <country value="1">Україна</country>
+            <region value="1658">Днепропетровская область</region>
+            <county value="1753">Криворожский горсовет</county>
+            <city value="1757">Кривой Рог</city>
+            <borough value="1757">Кривой Рог</borough>
+            <district value="7886">Покровский</district>
+            <street value="14267">5-й Заречный</street>
+            <street_type value="street">улица</street_type>
+            <map_lat>47.9994334</map_lat>
+            <map_lng>33.4753221</map_lng>
+            <landmark>5 заречный</landmark>
+            <region_uk value="1658">Дніпропетровська область</region_uk>
+            <county_uk value="1753" visible="1">Криворізька міськрада</county_uk>
+            <city_uk value="1757">Кривий Ріг</city_uk>
+            <borough_uk value="Кривой Рог">Кривий Ріг</borough_uk>
+            <district_uk value="7886">Покровський</district_uk>
+            <street_uk value="14267">5-й Зарічний</street_uk>
+            <street_type_uk value="street">вулиця</street_type_uk>
+        </location>
+        <total_floors>9</total_floors>
+        <floor>4</floor>
+        <area_total>47</area_total>
+        <area_living>30</area_living>
+        <area_kitchen>7</area_kitchen>
+        <room_count>2</room_count>
+        <price type="per_object" currency="USD">16000</price>
+        <images>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/94ad757abdd792185c4043de087d7c9e.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/1f72e057ef2635374590ede29f512ebe.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/9497c39a837d1ddad2c8229bb281695f.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/426d4263be193fa0663f9cec825a7499.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/cab85b91f35aa620d5341c28cb111792.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/d4bfba0a6552f49c1612092a6ea22898.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/75b7a9a3453d6c68eae83b5597049bb1.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/c4ab9aab827dce8c18ef737e29dcbe8d.jpg</image_url>
+        </images>
+        <properties>
+            <property attribute="property_2" label="Газ">Есть</property>
+            <property attribute="property_18" label="Ремонт">частичный ремонт</property>
+            <property attribute="property_52" label="Отопление">централизованное</property>
+            <property attribute="property_59" label="ексклюзив">Да</property>
+        </properties>
+        <user>
+            <email>proekt6@i.ua</email>
+            <name>Андрей</name>
+            <phones>
+                <phone>380971732450</phone>
+            </phones>
+        </user>
+        <tags>
             <tag>5 заречный</tag>
         </tags>
-        <created_at>2026-09-19T13:43:09+03:00</created_at>
-        <updated_at>2026-09-20T21:47:21+03:00</updated_at>
+        <created_at>2026-09-20T12:52:11+03:00</created_at>
+        <updated_at>2026-11-05T14:44:07+02:00</updated_at>
+    </item>
+    <item internal-id="147">
+        <status>active</status>
+        <is_new_building>0</is_new_building>
+        <article>144</article>
+        <title>Продаж / Квартира / Маршала Василевського, Покровський, Кривий Ріг</title>
+        <description>Кривий Ріг, Бульвар Миколи Вороного (Бульвар Маршала Василевського) - продається гарна 2-кімнатна квартира!&#13;
+&#13;
+Пропонується затишна 2-кімнатна квартира на комфортному 5-му поверсі 9-поверхового будинку.&#13;
+&#13;
+Площа: 50 м² / 28 м² / 8 м². &quot;Чешка&quot;&#13;
+&#13;
+Квартира під ремонт, не кутова. Усі вікна - дерев'янні. Є бойлер, на будинку теплолічильник.&#13;
+&#13;
+Зацікавила пропозиція? Телефонуйте - домовимося про перегляд!&#13;
+ID 144</description>
+        <category value="1">Жилая недвижимость</category>
+        <realty_type value="1">Квартира</realty_type>
+        <deal value="1">Продажа</deal>
+        <location>
+            <country value="1">Україна</country>
+            <region value="1658">Днепропетровская область</region>
+            <county value="1753">Криворожский горсовет</county>
+            <city value="1757">Кривой Рог</city>
+            <borough value="1757">Кривой Рог</borough>
+            <district value="7886">Покровский</district>
+            <street value="7638">Маршала Василевского</street>
+            <street_type value="boulevard">бульвар</street_type>
+            <map_lat>47.9652677</map_lat>
+            <map_lng>33.4495377</map_lng>
+            <landmark>бмв</landmark>
+            <region_uk value="1658">Дніпропетровська область</region_uk>
+            <county_uk value="1753" visible="1">Криворізька міськрада</county_uk>
+            <city_uk value="1757">Кривий Ріг</city_uk>
+            <borough_uk value="Кривой Рог">Кривий Ріг</borough_uk>
+            <district_uk value="7886">Покровський</district_uk>
+            <street_uk value="7638">Маршала Василевського</street_uk>
+            <street_type_uk value="boulevard">бульвар</street_type_uk>
+        </location>
+        <total_floors>9</total_floors>
+        <floor>5</floor>
+        <area_total>50</area_total>
+        <area_living>28</area_living>
+        <area_kitchen>9</area_kitchen>
+        <room_count>2</room_count>
+        <price type="per_object" currency="USD">16000</price>
+        <images>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/09/d459066b957968cd8b90bca6beb3a398.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/09/a7f4b0d72b6265dadd591b958b913cff.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/09/b403e932ec581e28eab680a6c8f10985.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/09/7288b7d6f078f480ea729b9bd3fc71c1.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/09/b5a186d6ad71ab4528819daa1d08574a.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/09/bb197ee43128dfcbde9d83cf6009ba01.jpg</image_url>
+            <image_url>https://recrm21.s3.eu-west-1.amazonaws.com/2026/09/5e7f9f04fdfa6e79c3799d27da968c6b.jpg</image_url>
+        </images>
+        <properties>
+            <property attribute="property_2" label="Газ">Есть</property>
+            <property attribute="property_18" label="Ремонт">без ремонта</property>
+            <property attribute="property_51" label="дополнительно">теневая база</property>
+            <property attribute="property_52" label="Отопление">централизованное</property>
+        </properties>
+        <user>
+            <email>proekt6@i.ua</email>
+            <name>Андрей</name>
+            <phones>
+                <phone>380971732450</phone>
+            </phones>
+        </user>
+        <tags>
+            <tag>бмв</tag>
+        </tags>
+        <created_at>2026-09-23T11:20:34+03:00</created_at>
+        <updated_at>2026-10-03T10:44:02+03:00</updated_at>
     </item>
 </response>
