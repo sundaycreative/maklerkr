@@ -5569,7 +5569,7 @@ ID 141&#13;
 Квартира поліпшеного планування, високий цоколь.&#13;
 &#13;
 Квартира розташована на 1/9 поверсі, не кутова, двостороння.&#13;
-Площа 55/30/9м2&#13;
+Площа 57/30/9м2&#13;
 Кімнати окремі, великий коридор та кухня, є засклена м/п лоджія.&#13;
 Містка комора, яку можна облаштувати під гардеробну кімнату.&#13;
 &#13;
@@ -5628,7 +5628,7 @@ ID 155&#13;
         <room_count>2</room_count>
         <price type="per_object" currency="USD">14000</price>
         <images>
-            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/335c8e2d07e09b58aeb9088ea8081457.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/9e201e54aeb64d7c0384b4d5a20163fb.jpg</image_url>
             <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/8c2223e3309cbf33893d2cfc96d5ffd3.jpg</image_url>
             <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/c3d26a8d7ad1a5b45d21cce3435aa198.jpg</image_url>
             <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/657383366e62076b5652a0d761be265d.jpg</image_url>
@@ -5651,6 +5651,7 @@ ID 155&#13;
             <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/20a9cc66e39037e41bdabed29cb33507.jpg</image_url>
             <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/57c44f2eb947e756585dcd410acb1aae.jpg</image_url>
             <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/7fe1935719c1893a673fc0f8c565557c.jpg</image_url>
+            <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/335c8e2d07e09b58aeb9088ea8081457.jpg</image_url>
             <image_url>https://crm-08498194.s3.eu-west-1.amazonaws.com/makler-kr/estate-images/7b759e510f406c3f7e148044c3fd298d.jpg</image_url>
         </images>
         <properties>
@@ -5672,6 +5673,6 @@ ID 155&#13;
             <tag>солнечный</tag>
         </tags>
         <created_at>2026-10-31T19:02:24+02:00</created_at>
-        <updated_at>2026-12-09T10:40:14+02:00</updated_at>
+        <updated_at>2026-12-11T12:43:17+02:00</updated_at>
     </item>
 </response>
